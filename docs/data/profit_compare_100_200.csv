@@ -1,8 +1,17 @@
 spawn,norm,kind,source,lo,hi,n,date,url,cluster,cluster_members
-Exotic cave,cave exotic,computed,sesje+kille (nasz model),23824,23824,1,2026-11-28,,Exotic cave,Exotic cave
-Ora West,ora,computed,sesje+kille (nasz model),13617,13617,1,2026-11-28,,Ora West,Ora West
-Ora West,ora,measured,mediana loot/h z sesji,165626,165626,1,2026-11-28,https://www.hunt-analyser.com/hunt_sessions/58874,Ora West,Ora West
-Exotic cave,cave exotic,measured,mediana loot/h z sesji,341116,341116,1,2026-11-28,https://www.hunt-analyser.com/hunt_sessions/58278,Exotic cave,Exotic cave
+Deeplings - Gray Island,deepling gray island,computed,sesje+kille (nasz model),436480,436480,1,2026-11-29,,Deeplings - Gray Island,Deeplings - Gray Island
+Yalahar Sunkenquarter,sunkenquarter yalahar,computed,sesje+kille (nasz model),184674,184674,1,2026-11-29,,Yalahar Sunkenquarter,Yalahar Sunkenquarter
+Drefia Elder Wyrms Test,drefia elder wyrm,computed,sesje+kille (nasz model),87140,87140,1,2026-11-29,,Drefia Elder Wyrms Test,Drefia Elder Wyrms Test|Drefia Wyrms
+Barkless Solo,barkles,computed,sesje+kille (nasz model),45456,45456,1,2026-11-29,,Barkless Fullwaste,Barkless Fullwaste|Barkless Solo
+Ora West,ora,computed,sesje+kille (nasz model),21042,21042,1,2026-11-29,,Ora West,Ora West
+Oramond/West Plains,oramond plain,computed,sesje+kille (nasz model),12248,12248,1,2026-11-29,,Oramond/West Plains,Oramond/West Plains
+Ora West,ora,measured,mediana loot/h z sesji,165626,165626,1,2026-11-29,https://www.hunt-analyser.com/hunt_sessions/58874,Ora West,Ora West
+Barkless Fullwaste,barkles fullwaste,measured,mediana loot/h z sesji,31547,31547,1,2026-11-29,https://www.hunt-analyser.com/hunt_sessions/63438,Barkless Fullwaste,Barkless Fullwaste|Barkless Solo
+Barkless Solo,barkles,measured,mediana loot/h z sesji,45705,45705,1,2026-11-29,https://www.hunt-analyser.com/hunt_sessions/63287,Barkless Fullwaste,Barkless Fullwaste|Barkless Solo
+Oramond/West Plains,oramond plain,measured,mediana loot/h z sesji,336250,336250,1,2026-11-29,https://www.hunt-analyser.com/hunt_sessions/63188,Oramond/West Plains,Oramond/West Plains
+Yalahar Sunkenquarter,sunkenquarter yalahar,measured,mediana loot/h z sesji,193328,193328,1,2026-11-29,https://www.hunt-analyser.com/hunt_sessions/63004,Yalahar Sunkenquarter,Yalahar Sunkenquarter
+Deeplings - Gray Island,deepling gray island,measured,mediana loot/h z sesji,436825,436825,1,2026-11-29,https://www.hunt-analyser.com/hunt_sessions/63018,Deeplings - Gray Island,Deeplings - Gray Island
+Drefia Elder Wyrms Test,drefia elder wyrm,measured,mediana loot/h z sesji,87406,87406,1,2026-11-29,https://www.hunt-analyser.com/hunt_sessions/63000,Drefia Elder Wyrms Test,Drefia Elder Wyrms Test|Drefia Wyrms
 Werehyenas,werehyena,guide,MMOKB (2026-07-24),200000,400000,,2026-07-24,,Werehyenas,Werehyenas
 Gazer Spectres,gazer spectre,guide,MMOKB (2026-07-24),100000,200000,,2026-07-24,,Gazer Spectres,Gazer Spectres
 Glooth Bandits,bandit glooth,guide,MMOKB+TibiaVault (2026-07-24),200000,700000,,2026-07-24,,Glooth Bandits,Glooth Bandits
@@ -21,7 +30,7 @@ Iksupan,iksupan,community,gracze (link),150000,450000,,2026,https://www.reddit.c
 Iksupan,iksupan,community,gracze (link),150000,300000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1q9uw3u/tibia_52_druid_iksupan_600_800_k_raw_xp_h_150_300/,Iksupan,Iksupan
 Mutated Tigers Alchemy,alchemy mutated tiger,community,gracze (link),148000,148000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1utdzii/new_player_mana_usage_guidance_and_other_things/,Mutated Tigers Alchemy,Mutated Tigers Alchemy
 Edron Heroes -2-3,edron heroe,community,gracze (link),150000,150000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1u5h0eg/drefia_wyrms_lower_floor_edron_heroes_23_other/,Edron Heroes -2-3,Edron Heroes -2-3
-Drefia Wyrms,drefia wyrm,community,gracze (link),20000,20000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1u5h0eg/drefia_wyrms_lower_floor_edron_heroes_23_other/,Drefia Wyrms,Drefia Wyrms
+Drefia Wyrms,drefia wyrm,community,gracze (link),20000,20000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1u5h0eg/drefia_wyrms_lower_floor_edron_heroes_23_other/,Drefia Elder Wyrms Test,Drefia Elder Wyrms Test|Drefia Wyrms
 Nagas,naga,community,gracze (link),300000,300000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1w4737b/51kk_raw_xph_on_344_ed_nagas_are_insane_300k/,Nagas,Nagas
 Summer Court,court summer,community,gracze (link),400000,600000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1vg3nd4/is_summer_court_the_best_hunt_for_315_ed_45kk_raw/,Summer Court,Summer Court|Summer/Winter Court
 Asuras/Falcons,asura falcon,community,gracze (link),600000,600000,,2026,https://www.reddit.com/r/TibiaMMO/comments/1qiul6a/853rp_where_and_how_to_hunt/,Asuras/Falcons,Asuras/Falcons

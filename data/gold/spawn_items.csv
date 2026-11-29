@@ -1798,6 +1798,7 @@ Quaras Podzilla,platinum coins,,,,,,3,Quara Looter|Quara Plunderer|Quara Raider
 Teste 1 Quara Podizilla,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Teste 2 Quara Podizilla,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Podzilla Quaras - Bug Chain effect,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
+QUARA PODZILLA,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Quara solo,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Darashiah WereHyena -2 south,axes,3274,,,,,1,Werehyaena
 Darashiah WereHyena -2 south,gold coins,,,,,,1,Lich
@@ -2253,8 +2254,8 @@ Oramond Furys,slightly rusted legs,8899,,,,,1,Fury
 Oramond Furys,soul orbs,5944,,,,,1,Fury|Nightmare
 Oramond Furys,terra rods,3065,1955,1560,1956,2026-09-14 21:30,1,Fury
 Oramond Furys,wands of cosmic energy,,,,,,1,Spectre
-Burster Spectres,great spirit potions,7642,151,113,152,2026-09-14 21:18,3,Burster Spectre
-Burster Spectres,platinum coins,,,,,,3,Burster Spectre
+Burster Spectres,great spirit potions,7642,151,113,152,2026-09-14 21:18,4,Burster Spectre
+Burster Spectres,platinum coins,,,,,,4,Burster Spectre
 GAZER SPECTRE +21% DMG BOUNTY,brown crystal splinters,16123,398,263,399,2026-09-14 21:21,1,Gazer Spectre
 GAZER SPECTRE +21% DMG BOUNTY,halberds,3269,598,274,599,2026-09-14 21:25,1,Thanatursus
 GAZER SPECTRE +21% DMG BOUNTY,ham,3582,,,,,1,Thanatursus
@@ -2384,18 +2385,18 @@ Asura mirror,hellspawn tails,10304,,,,,2,Hellspawn
 Asura mirror,peacock feather fans,21975,,,,,2,Dawnfire Asura|Frost Flower Asura|Midnight Asura
 Asura mirror,platinum coins,,,,,,2,Dawnfire Asura|Frost Flower Asura|Midnight Asura
 Asura mirror,soul orbs,5944,,,,,2,Dawnfire Asura|Frost Flower Asura|Midnight Asura
-Asura Mirror,assassin stars,7368,14,4,15,2026-09-14 21:28,11,Frost Flower Asura
-Asura Mirror,demonic essence,6499,999,898,1000,2026-09-14 21:33,11,Dawnfire Asura|Frost Flower Asura|Midnight Asura
-Asura Mirror,flasks of demonic blood,,,,,,11,Dawnfire Asura|Frost Flower Asura|Midnight Asura
-Asura Mirror,gold coins,,,,,,11,Crocodile|Dawnfire Asura|Frost Flower Asura|Hellspawn|Midnight Asura|Nomad
-Asura Mirror,golden lotus brooches,,,,,,11,Dawnfire Asura|Frost Flower Asura|Midnight Asura
-Asura Mirror,great health potions,239,14,,15,2026-09-14 21:18,11,Frost Flower Asura|Hellspawn
-Asura Mirror,ham,3582,,,,,11,Crocodile
-Asura Mirror,hellspawn tails,10304,,,,,11,Hellspawn
-Asura Mirror,peacock feather fans,21975,,,,,11,Dawnfire Asura|Frost Flower Asura|Midnight Asura
-Asura Mirror,pieces of crocodile leather,,,,,,11,Crocodile
-Asura Mirror,platinum coins,,,,,,11,Dawnfire Asura|Frost Flower Asura|Midnight Asura
-Asura Mirror,soul orbs,5944,,,,,11,Dawnfire Asura|Frost Flower Asura|Midnight Asura
+Asura Mirror,assassin stars,7368,14,4,15,2026-09-14 21:28,12,Frost Flower Asura
+Asura Mirror,demonic essence,6499,999,898,1000,2026-09-14 21:33,12,Dawnfire Asura|Frost Flower Asura|Midnight Asura
+Asura Mirror,flasks of demonic blood,,,,,,12,Dawnfire Asura|Frost Flower Asura|Midnight Asura
+Asura Mirror,gold coins,,,,,,12,Crocodile|Dawnfire Asura|Frost Flower Asura|Hellspawn|Midnight Asura|Nomad
+Asura Mirror,golden lotus brooches,,,,,,12,Dawnfire Asura|Frost Flower Asura|Midnight Asura
+Asura Mirror,great health potions,239,14,,15,2026-09-14 21:18,12,Frost Flower Asura|Hellspawn
+Asura Mirror,ham,3582,,,,,12,Crocodile
+Asura Mirror,hellspawn tails,10304,,,,,12,Hellspawn
+Asura Mirror,peacock feather fans,21975,,,,,12,Dawnfire Asura|Frost Flower Asura|Midnight Asura
+Asura Mirror,pieces of crocodile leather,,,,,,12,Crocodile
+Asura Mirror,platinum coins,,,,,,12,Dawnfire Asura|Frost Flower Asura|Midnight Asura
+Asura Mirror,soul orbs,5944,,,,,12,Dawnfire Asura|Frost Flower Asura|Midnight Asura
 True asuras,arrows,3447,2,2,3,2026-09-14 21:24,28,Hunter
 True asuras,assassin stars,7368,14,4,15,2026-09-14 21:28,28,Frost Flower Asura|Hellhound
 True asuras,axes,3274,,,,,28,Bandit
@@ -3623,9 +3624,69 @@ Banuta -3,soul orbs,5944,,,,,1,Nightmare
 Banuta -3,spiked iron balls,10408,,,,,1,Eternal Guardian
 Banuta -3,strands of medusa hair,,,,,,1,Medusa
 Banuta -3,ultimate health potions,7643,108,91,109,2026-09-14 21:18,1,Medusa|Phantasm
-QUARA PODZILLA,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Cult Carlin -2 x2,bolts,3446,2,1,3,2026-09-14 21:24,1,Vicious Squire
 Cult Carlin -2 x2,crossbows,3349,,,,,1,Vicious Squire
 Cult Carlin -2 x2,gold coins,,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar|Renegade Knight|Vicious Squire|Vile Grandmaster
 Cult Carlin -2 x2,meat,3577,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar|Vicious Squire|Vile Grandmaster
 Cult Carlin -2 x2,platinum coins,,,,,,1,Renegade Knight|Vile Grandmaster
+Drefia Elder Wyrms Test,books of necromantic rituals,,,,,,1,Necromancer
+Drefia Elder Wyrms Test,cheese and gold coins ,,,,,,1,Rat
+Drefia Elder Wyrms Test,dark rosaries,,,,,,1,Priestess
+Drefia Elder Wyrms Test,dragon ham,3583,,,,,1,Elder Wyrm|Wyrm
+Drefia Elder Wyrms Test,flasks of embalming fluid,,,,,,1,Mummy
+Drefia Elder Wyrms Test,gauze bandages,9649,1098,617,1099,2026-09-14 21:34,1,Mummy
+Drefia Elder Wyrms Test,goat grasses,,,,,,1,Priestess
+Drefia Elder Wyrms Test,gold coins,,,,,,1,Elder Wyrm|Mummy|Necromancer|Vampire|Wyrm
+Drefia Elder Wyrms Test,platinum coins,,,,,,1,Elder Wyrm
+Drefia Elder Wyrms Test,poison arrows,3448,,,,,1,Necromancer
+Drefia Elder Wyrms Test,sling herbs,3738,,,,,1,Priestess
+Drefia Elder Wyrms Test,strong health potions,236,10,4,11,2026-09-14 21:18,1,Elder Wyrm|Wyrm
+Drefia Elder Wyrms Test,strong mana potions,237,116,100,117,2026-09-14 21:18,1,Elder Wyrm|Wyrm
+Drefia Elder Wyrms Test,worms,3492,,,,,1,Mummy
+Drefia Elder Wyrms Test,wyrm scales,9665,,,,,1,Elder Wyrm|Wyrm
+Yalahar Sunkenquarter,gold coins,,,,,,1,Quara Constrictor|Quara Hydromancer|Quara Mantassin|Quara Pincher|Quara Predator
+Yalahar Sunkenquarter,great health potions,239,14,,15,2026-09-14 21:18,1,Quara Pincher
+Yalahar Sunkenquarter,mantassin tails,11489,,,,,1,Quara Mantassin
+Yalahar Sunkenquarter,platinum coins,,,,,,1,Quara Pincher
+Yalahar Sunkenquarter,quara bones,11491,,,,,1,Quara Predator
+Yalahar Sunkenquarter,quara eyes,11488,,,,,1,Quara Hydromancer
+Yalahar Sunkenquarter,quara pincers,11490,,,,,1,Quara Pincher
+Yalahar Sunkenquarter,quara tentacles,11487,,,,,1,Quara Constrictor
+Deeplings - Gray Island,deepling breaktime snacks,14011,,,,,1,Deepling Guard
+Deeplings - Gray Island,deepling filets,14085,,,,,1,Deepling Spellsinger|Deepling Warrior
+Deeplings - Gray Island,deepling guard belt buckles,14010,,,,,1,Deepling Guard
+Deeplings - Gray Island,deepling ridges,14041,,,,,1,Deepling Warrior
+Deeplings - Gray Island,deepling scales,14017,,,,,1,Shark
+Deeplings - Gray Island,deepling warts,14012,,,,,1,Deepling Warrior
+Deeplings - Gray Island,deeptags,14013,,,,,1,Deepling Warrior
+Deeplings - Gray Island,eyes of a deepling,,,,,,1,Deepling Guard
+Deeplings - Gray Island,fish,3578,,,,,1,Shark
+Deeplings - Gray Island,gold coins,,,,,,1,Deepling Guard|Deepling Scout|Deepling Spellsinger|Deepling Warrior|Shark
+Deeplings - Gray Island,gold coins ,,,,,,1,Manta Ray
+Deeplings - Gray Island,great health potions,239,14,,15,2026-09-14 21:18,1,Deepling Guard|Deepling Warrior
+Deeplings - Gray Island,great mana potions,53161,,,,,1,Deepling Guard|Deepling Warrior
+Deeplings - Gray Island,hunting spears,3347,,,,,1,Deepling Scout
+Deeplings - Gray Island,key to the Drowned Libraries,,,,,,1,Deepling Spellsinger
+Deeplings - Gray Island,platinum coins,,,,,,1,Deepling Guard|Deepling Spellsinger
+Deeplings - Gray Island,shrimp ,,,,,,1,Calamary
+Deeplings - Gray Island,spellsinger&#39;s seals,,,,,,1,Deepling Spellsinger
+Oramond/West Plains,fish,3578,,,,,1,Quara Hydromancer Scout
+Oramond/West Plains,globs of glooth,,,,,,1,Devourer|Glooth Blob|Rot Elemental
+Oramond/West Plains,glooth injection tubes,21103,,,,,1,Glooth Golem
+Oramond/West Plains,gold coins,,,,,,1,Blood Beast|Devourer|Glooth Blob|Glooth Golem|Quara Constrictor Scout|Quara Hydromancer Scout
+Oramond/West Plains,great mana potions,53161,,,,,1,Glooth Golem
+Oramond/West Plains,necromantic rust,21196,,,,,1,Rustheap Golem
+Oramond/West Plains,platinum coins,,,,,,1,Devourer|Glooth Golem|Rot Elemental|Rustheap Golem
+Oramond/West Plains,poisoned fangs,21195,,,,,1,Blood Beast
+Oramond/West Plains,quara bones,11491,,,,,1,Quara Predator Scout
+Oramond/West Plains,quara eyes,11488,,,,,1,Quara Hydromancer Scout
+Oramond/West Plains,quara pincers,11490,,,,,1,Quara Pincher Scout
+Oramond/West Plains,quara tentacles,11487,,,,,1,Quara Constrictor Scout
+Oramond/West Plains,shrimp,3581,,,,,1,Quara Constrictor Scout|Quara Hydromancer Scout
+Oramond/West Plains,slime hearts,21194,,,,,1,Blood Beast
+Oramond/West Plains,strong health potions,236,10,4,11,2026-09-14 21:18,1,Rot Elemental
+Oramond/West Plains,strong mana potions,237,116,100,117,2026-09-14 21:18,1,Rot Elemental
+Barkless Solo,fig leafs,25742,,,,,1,Barkless Fanatic
+Barkless Solo,gold coins,,,,,,1,Barkless Devotee|Barkless Fanatic
+Barkless Fullwaste,fig leafs,25742,,,,,1,Barkless Fanatic
+Barkless Fullwaste,gold coins,,,,,,1,Barkless Devotee|Barkless Fanatic

@@ -1,6 +1,7 @@
 spawn,norm,consensus_h,spread_pct,n_sources,members,sources
 Asuras/Falcons,Asuras/Falcons,600000,0.0,1,Asuras/Falcons,community:gracze (link)
 Glooth Bandits,Glooth Bandits,450000,1.11,1,Glooth Bandits,guide:MMOKB+TibiaVault (2026-07-24)
+Deeplings - Gray Island,Deeplings - Gray Island,436480,0.0,2,Deeplings - Gray Island,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
 Asura Palace,Asura Palace,400000,1.0,1,Asura Palace,guide:TibiaVault (2026-03)
 Carnivoras,Carnivoras,400000,1.0,1,Carnivoras,guide:TibiaVault (2026-03)
 Edron Werecreatures,Edron Werecreatures,350000,0.86,1,Edron Werecreatures,guide:TibiaVault (2026-03)
@@ -12,11 +13,13 @@ Ghastly Dragons,Ghastly Dragons,250000,0.8,1,Ghastly Dragons,guide:TibiaVault (2
 Iksupan,Iksupan,225000,1.33,2,Iksupan,community:gracze (link)
 Banuta,Banuta,200000,1.0,1,Banuta,guide:TibiaVault (2026-03)
 Nightmare Isles,Nightmare Isles,200000,1.0,1,Nightmare Isles,guide:TibiaVault (2026-03)
+Yalahar Sunkenquarter,Yalahar Sunkenquarter,184674,0.05,2,Yalahar Sunkenquarter,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
 Lizard City,Lizard City,175000,0.86,1,Lizard City,guide:TibiaVault (2026-03)
 Gazer Spectres,Gazer Spectres,150000,0.67,1,Gazer Spectres,guide:MMOKB (2026-07-24)
 Edron Heroes -2-3,Edron Heroes -2-3,150000,0.0,1,Edron Heroes -2-3,community:gracze (link)
 Mutated Tigers Alchemy,Mutated Tigers Alchemy,148000,0.0,1,Mutated Tigers Alchemy,community:gracze (link)
-Exotic cave,Exotic cave,23824,13.32,2,Exotic cave,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
-Drefia Wyrms,Drefia Wyrms,20000,0.0,1,Drefia Wyrms,community:gracze (link)
-Ora West,Ora West,13617,11.16,2,Ora West,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
+Drefia Elder Wyrms Test,Drefia Elder Wyrms Test,87140,0.77,3,Drefia Elder Wyrms Test|Drefia Wyrms,community:gracze (link)|computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
+Barkless Solo,Barkless Fullwaste,45456,0.31,3,Barkless Fullwaste|Barkless Solo,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
+Ora West,Ora West,21042,6.87,2,Ora West,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
+Oramond/West Plains,Oramond/West Plains,12248,26.45,2,Oramond/West Plains,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
 Lava Lurkers,Lava Lurkers,-225000,-1.11,2,Lava Lurkers|Ravenous Lava Lurkers,guide:MMOKB (2026-07-24)|guide:TibiaBuddy mage (2026-04-24)
