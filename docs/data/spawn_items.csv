@@ -2137,19 +2137,19 @@ Burster Spectre #56,great spirit potions,7642,151,113,152,2026-09-14 21:18,1,Bur
 Burster Spectre #56,platinum coins,,,,,,1,Burster Spectre
 Burster Spectre #57,great spirit potions,7642,151,113,152,2026-09-14 21:18,1,Burster Spectre
 Burster Spectre #57,platinum coins,,,,,,1,Burster Spectre
-Gazer Spectres,brown crystal splinters,16123,398,263,399,2026-09-14 21:21,4,Gazer Spectre
-Gazer Spectres,fish,3578,,,,,4,Swamp Troll
-Gazer Spectres,gold coins,,,,,,4,Swamp Troll
-Gazer Spectres,halberds,3269,598,274,599,2026-09-14 21:25,4,Thanatursus
-Gazer Spectres,ham,3582,,,,,4,Thanatursus
-Gazer Spectres,leather boots,3552,,,,,4,Swamp Troll
-Gazer Spectres,meat,3577,,,,,4,Thanatursus
-Gazer Spectres,mouldy cheeses,3120,,,,,4,Swamp Troll
-Gazer Spectres,platinum coins,,,,,,4,Gazer Spectre|Thanatursus
-Gazer Spectres,small diamonds,3028,299,241,300,2026-09-14 21:24,4,Gazer Spectre
-Gazer Spectres,small sapphires,3029,248,214,249,2026-09-14 21:24,4,Gazer Spectre
-Gazer Spectres,spears,3277,,,,,4,Swamp Troll
-Gazer Spectres,torches,,,,,,4,Swamp Troll
+Gazer Spectres,brown crystal splinters,16123,398,263,399,2026-09-14 21:21,5,Gazer Spectre
+Gazer Spectres,fish,3578,,,,,5,Swamp Troll
+Gazer Spectres,gold coins,,,,,,5,Swamp Troll
+Gazer Spectres,halberds,3269,598,274,599,2026-09-14 21:25,5,Thanatursus
+Gazer Spectres,ham,3582,,,,,5,Thanatursus
+Gazer Spectres,leather boots,3552,,,,,5,Swamp Troll
+Gazer Spectres,meat,3577,,,,,5,Thanatursus
+Gazer Spectres,mouldy cheeses,3120,,,,,5,Swamp Troll
+Gazer Spectres,platinum coins,,,,,,5,Gazer Spectre|Thanatursus
+Gazer Spectres,small diamonds,3028,299,241,300,2026-09-14 21:24,5,Gazer Spectre
+Gazer Spectres,small sapphires,3029,248,214,249,2026-09-14 21:24,5,Gazer Spectre
+Gazer Spectres,spears,3277,,,,,5,Swamp Troll
+Gazer Spectres,torches,,,,,,5,Swamp Troll
 Ripper Spectre,great spirit potions,7642,151,113,152,2026-09-14 21:18,8,Arachnophobica|Ripper Spectre
 Ripper Spectre,platinum coins,,,,,,8,Arachnophobica|Ripper Spectre
 Ripper Spectre,two handed swords,3265,,,,,8,Ripper Spectre
@@ -2989,14 +2989,14 @@ Demons Goroma,small topazes,,,,,,1,Demon
 Demons Goroma,soul orbs,5944,,,,,1,Hellhound
 Demons Goroma,throwing stars,3287,,,,,1,Demon Skeleton
 Demons Goroma,ultimate health potions,7643,108,91,109,2026-09-14 21:18,1,Demon|Hellhound
-Grim Reaper,demonic essence,6499,999,898,1000,2026-09-14 21:33,11,Grim Reaper|Nightmare
-Grim Reaper,essences of a bad dream,,,,,,11,Nightmare
-Grim Reaper,flasks of demonic blood,,,,,,11,Grim Reaper|Nightmare
-Grim Reaper,gold coins,,,,,,11,Grim Reaper|Nightmare|Nightmare Scion
-Grim Reaper,ham,3582,,,,,11,Nightmare
-Grim Reaper,meat,3577,,,,,11,Nightmare Scion
-Grim Reaper,scythe legs,10312,,,,,11,Nightmare
-Grim Reaper,soul orbs,5944,,,,,11,Nightmare
+Grim Reaper,demonic essence,6499,999,898,1000,2026-09-14 21:33,12,Grim Reaper|Nightmare
+Grim Reaper,essences of a bad dream,,,,,,12,Nightmare
+Grim Reaper,flasks of demonic blood,,,,,,12,Grim Reaper|Nightmare
+Grim Reaper,gold coins,,,,,,12,Grim Reaper|Nightmare|Nightmare Scion
+Grim Reaper,ham,3582,,,,,12,Nightmare
+Grim Reaper,meat,3577,,,,,12,Nightmare Scion
+Grim Reaper,scythe legs,10312,,,,,12,Nightmare
+Grim Reaper,soul orbs,5944,,,,,12,Nightmare
 Oramond Demon,assassin stars,7368,14,4,15,2026-09-14 21:28,1,Demon
 Oramond Demon,demon horns,5954,,,,,1,Demon
 Oramond Demon,demonic essence,6499,999,898,1000,2026-09-14 21:33,1,Demon|Grim Reaper
@@ -3708,3 +3708,51 @@ dark faun cave,gold coins,,,,,,1,Boogy|Dark Faun|Faun|Nymph|Swan Maiden|Twisted 
 dark faun cave,shimmering beetles,25693,,,,,1,Boogy|Dark Faun|Faun|Twisted Pooka
 dark faun cave,strong health potions,236,10,4,11,2026-09-14 21:18,1,Boogy|Dark Faun|Faun|Twisted Pooka
 dark faun cave,wild flowers,25691,,,,,1,Nymph|Swan Maiden
+Hydra,axes,3274,,,,,1,Bandit
+Hydra,brass shields,3411,52,22,53,2026-09-14 21:19,1,Bandit
+Hydra,gold coins,,,,,,1,Bandit|Bug|Hydra|Nomad|Terramite
+Hydra,ham,3582,,,,,1,Hydra
+Hydra,hydra heads,10282,,,,,1,Hydra
+Hydra,leather legs,3559,,,,,1,Bandit
+Hydra,maces,3286,,,,,1,Bandit
+Hydra,platinum coins,,,,,,1,Hydra
+Hydra,terramite legs,10454,,,,,1,Terramite
+Roshamuul Prison (-3),assassin stars,7368,14,4,15,2026-09-14 21:28,1,Hellhound|Juggernaut
+Roshamuul Prison (-3),battle hammers,3305,114,112,115,2026-09-14 21:26,1,Plaguesmith
+Roshamuul Prison (-3),black pearls,3027,279,231,280,2026-09-14 21:21,1,Hellhound
+Roshamuul Prison (-3),blank runes,3147,,7,,2026-09-14 21:19,1,Blightwalker
+Roshamuul Prison (-3),blazing bones,16131,787,363,788,2026-09-14 21:31,1,Hellhound
+Roshamuul Prison (-3),brown crystal splinters,16123,398,263,399,2026-09-14 21:21,1,Frazzlemaw
+Roshamuul Prison (-3),bunches of wheat,,,,,,1,Blightwalker
+Roshamuul Prison (-3),bundles of cursed straw,,,,,,1,Blightwalker
+Roshamuul Prison (-3),demonic essence,6499,999,898,1000,2026-09-14 21:33,1,Blightwalker|Hellhound|Juggernaut|Nightmare
+Roshamuul Prison (-3),dirty capes,3122,,,,,1,Plaguesmith
+Roshamuul Prison (-3),essences of a bad dream,,,,,,1,Nightmare
+Roshamuul Prison (-3),fiery hearts,9636,,,,,1,Hellhound
+Roshamuul Prison (-3),fire mushrooms,3731,,,,,1,Demon Outcast
+Roshamuul Prison (-3),flasks of demonic blood,,,,,,1,Dark Torturer|Hellhound|Juggernaut|Nightmare
+Roshamuul Prison (-3),frazzle skins,20199,,,,,1,Frazzlemaw
+Roshamuul Prison (-3),frazzle tongues,20198,,,,,1,Frazzlemaw
+Roshamuul Prison (-3),gold coins,,,,,,1,Blightwalker|Dark Torturer|Demon Outcast|Frazzlemaw|Juggernaut|Nightmare
+Roshamuul Prison (-3),great health potions,239,14,,15,2026-09-14 21:18,1,Dark Torturer|Frazzlemaw|Juggernaut
+Roshamuul Prison (-3),great mana potions,53161,,,,,1,Blightwalker|Dark Torturer|Demon Outcast|Frazzlemaw|Hellhound|Juggernaut
+Roshamuul Prison (-3),great spirit potions,7642,151,113,152,2026-09-14 21:18,1,Hellhound
+Roshamuul Prison (-3),hailstorm rods,3067,2898,2623,2899,2026-09-14 21:30,1,Blightwalker
+Roshamuul Prison (-3),ham,3582,,,,,1,Dark Torturer|Hellhound|Juggernaut|Nightmare
+Roshamuul Prison (-3),hardened bones,5925,,,,,1,Hellhound
+Roshamuul Prison (-3),hellhound slobber,9637,,,,,1,Hellhound
+Roshamuul Prison (-3),morning stars,3282,,,,,1,Plaguesmith
+Roshamuul Prison (-3),mouldy cheeses,3120,,,,,1,Plaguesmith
+Roshamuul Prison (-3),pieces of iron,,,,,,1,Plaguesmith
+Roshamuul Prison (-3),platinum coins,,,,,,1,Blightwalker|Dark Torturer|Demon Outcast|Frazzlemaw|Hellhound|Juggernaut
+Roshamuul Prison (-3),scythe legs,10312,,,,,1,Nightmare
+Roshamuul Prison (-3),small amethysts,3033,198,172,199,2026-09-14 21:24,1,Juggernaut
+Roshamuul Prison (-3),small diamonds,3028,299,241,300,2026-09-14 21:24,1,Demon Outcast|Juggernaut
+Roshamuul Prison (-3),small emeralds,3032,249,161,250,2026-09-14 21:24,1,Demon Outcast|Juggernaut
+Roshamuul Prison (-3),small rubies,,,,,,1,Demon Outcast|Juggernaut
+Roshamuul Prison (-3),small sapphires,3029,248,214,249,2026-09-14 21:24,1,Demon Outcast
+Roshamuul Prison (-3),small topazes,,,,,,1,Demon Outcast|Juggernaut
+Roshamuul Prison (-3),soul orbs,5944,,,,,1,Blightwalker|Dark Torturer|Hellhound|Juggernaut|Nightmare
+Roshamuul Prison (-3),steel shields,3409,,,,,1,Plaguesmith
+Roshamuul Prison (-3),two handed swords,3265,,,,,1,Plaguesmith
+Roshamuul Prison (-3),ultimate health potions,7643,108,91,109,2026-09-14 21:18,1,Blightwalker|Demon Outcast|Hellhound
