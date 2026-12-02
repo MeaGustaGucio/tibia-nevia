@@ -1,22 +1,22 @@
 spawn,norm,kind,source,lo,hi,n,date,url,cluster,cluster_members
-Weretigers -2,weretiger,computed,sesje+kille (nasz model),69081,69081,2,2026-12-01,,Weretigers -1,Weretigers -1|Weretigers -2
-Gazer ED Solo,gazer,computed,sesje+kille (nasz model),58209,58209,1,2026-12-01,,Gazer ED Solo,Gazer ED Solo
-Draken Walls North Solo EK,draken wall,computed,sesje+kille (nasz model),43140,43140,1,2026-12-01,,Draken Walls North Solo EK,Draken Walls North Solo EK
-Weretigers -1,weretiger,computed,sesje+kille (nasz model),40278,40278,1,2026-12-01,,Weretigers -1,Weretigers -1|Weretigers -2
-Werehyena South,werehyena,computed,sesje+kille (nasz model),36880,36880,1,2026-12-01,,Werehyena South,Werehyena South
-Yalahar Grim Reapers,grim reaper yalahar,computed,sesje+kille (nasz model),31722,31722,1,2026-12-01,,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
-Hyaena Lairs (North),hyaena lair,computed,sesje+kille (nasz model),28834,28834,1,2026-12-01,,Hyaena Lairs (North),Hyaena Lairs (North)
-Grim Reaper - Yalahar,grim reaper yalahar,computed,sesje+kille (nasz model),22069,22069,1,2026-12-01,,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
-Banuta -6,banuta,computed,sesje+kille (nasz model),19761,19761,1,2026-12-01,,Banuta -6,Banuta -6
-Yalahar Grim Reapers,grim reaper yalahar,measured,mediana loot/h z sesji,412576,412576,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/61252,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
-Grim Reaper - Yalahar,grim reaper yalahar,measured,mediana loot/h z sesji,227971,227971,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/58641,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
-Werehyena South,werehyena,measured,mediana loot/h z sesji,784364,784364,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/59746,Werehyena South,Werehyena South
-Gazer ED Solo,gazer,measured,mediana loot/h z sesji,778289,778289,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/61166,Gazer ED Solo,Gazer ED Solo
-Weretigers -2,weretiger,measured,mediana loot/h z sesji,1383052,1383052,2,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/61205,Weretigers -1,Weretigers -1|Weretigers -2
-Weretigers -1,weretiger,measured,mediana loot/h z sesji,821167,821167,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/61121,Weretigers -1,Weretigers -1|Weretigers -2
-Hyaena Lairs (North),hyaena lair,measured,mediana loot/h z sesji,619440,619440,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/61378,Hyaena Lairs (North),Hyaena Lairs (North)
-Draken Walls North Solo EK,draken wall,measured,mediana loot/h z sesji,606530,606530,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/58896,Draken Walls North Solo EK,Draken Walls North Solo EK
-Banuta -6,banuta,measured,mediana loot/h z sesji,540205,540205,1,2026-12-01,https://www.hunt-analyser.com/hunt_sessions/58875,Banuta -6,Banuta -6
+Banuta -6,banuta,computed,sesje+kille (nasz model),102368,102368,1,2026-12-02,,Banuta -6,Banuta -6
+Weretigers -2,weretiger,computed,sesje+kille (nasz model),69646,69646,2,2026-12-02,,Weretigers -1,Weretigers -1|Weretigers -2
+Gazer ED Solo,gazer,computed,sesje+kille (nasz model),58209,58209,1,2026-12-02,,Gazer ED Solo,Gazer ED Solo
+Draken Walls North Solo EK,draken wall,computed,sesje+kille (nasz model),43140,43140,1,2026-12-02,,Draken Walls North Solo EK,Draken Walls North Solo EK
+Weretigers -1,weretiger,computed,sesje+kille (nasz model),40278,40278,1,2026-12-02,,Weretigers -1,Weretigers -1|Weretigers -2
+Werehyena South,werehyena,computed,sesje+kille (nasz model),36880,36880,1,2026-12-02,,Werehyena South,Werehyena South
+Yalahar Grim Reapers,grim reaper yalahar,computed,sesje+kille (nasz model),31722,31722,1,2026-12-02,,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
+Hyaena Lairs (North),hyaena lair,computed,sesje+kille (nasz model),28834,28834,1,2026-12-02,,Hyaena Lairs (North),Hyaena Lairs (North)
+Grim Reaper - Yalahar,grim reaper yalahar,computed,sesje+kille (nasz model),22069,22069,1,2026-12-02,,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
+Yalahar Grim Reapers,grim reaper yalahar,measured,mediana loot/h z sesji,412576,412576,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/61252,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
+Grim Reaper - Yalahar,grim reaper yalahar,measured,mediana loot/h z sesji,227971,227971,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/58641,Grim Reaper - Yalahar,Grim Reaper - Yalahar|Yalahar Grim Reapers
+Werehyena South,werehyena,measured,mediana loot/h z sesji,784364,784364,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/59746,Werehyena South,Werehyena South
+Gazer ED Solo,gazer,measured,mediana loot/h z sesji,778289,778289,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/61166,Gazer ED Solo,Gazer ED Solo
+Weretigers -2,weretiger,measured,mediana loot/h z sesji,1383052,1383052,2,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/61205,Weretigers -1,Weretigers -1|Weretigers -2
+Weretigers -1,weretiger,measured,mediana loot/h z sesji,821167,821167,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/61121,Weretigers -1,Weretigers -1|Weretigers -2
+Hyaena Lairs (North),hyaena lair,measured,mediana loot/h z sesji,619440,619440,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/61378,Hyaena Lairs (North),Hyaena Lairs (North)
+Draken Walls North Solo EK,draken wall,measured,mediana loot/h z sesji,606530,606530,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/58896,Draken Walls North Solo EK,Draken Walls North Solo EK
+Banuta -6,banuta,measured,mediana loot/h z sesji,540205,540205,1,2026-12-02,https://www.hunt-analyser.com/hunt_sessions/58875,Banuta -6,Banuta -6
 Asura Palace,asura palace,guide,TibiaVault (2026-03),200000,600000,,2026-03,,Asura Palace,Asura Palace
 Oramond Minos,mino oramond,guide,TibiaVault (2026-03),500000,1500000,,2026-03,,Oramond Minos,Oramond Minos
 Roshamuul Prison,prison roshamuul,guide,MMOKB (2026-07-24),500000,1000000,,2026-07-24,,Roshamuul Prison,Roshamuul Prison
