@@ -1772,6 +1772,11 @@ Weretigers -2,strong mana potions,237,116,100,117,2026-09-14 21:18,21,Jungle Moa
 Weretigers -2,werecrocodile tongues,43729,,,,,21,Feral Werecrocodile|Werecrocodile
 Weretigers -2,werepanther claws,43731,,,,,21,Werepanther
 Weretigers -2,weretiger teeth,,,,,,21,Weretiger|White Weretiger
+Cult Carlin -2 x2,bolts,3446,2,1,3,2026-09-14 21:24,1,Vicious Squire
+Cult Carlin -2 x2,crossbows,3349,,,,,1,Vicious Squire
+Cult Carlin -2 x2,gold coins,,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar|Renegade Knight|Vicious Squire|Vile Grandmaster
+Cult Carlin -2 x2,meat,3577,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar|Vicious Squire|Vile Grandmaster
+Cult Carlin -2 x2,platinum coins,,,,,,1,Renegade Knight|Vile Grandmaster
 Quara Sunken Quarter,gold coins,,,,,,1,Quara Constrictor|Quara Hydromancer|Quara Mantassin|Quara Pincher|Quara Predator
 Quara Sunken Quarter,great health potions,239,14,,15,2026-09-14 21:18,1,Quara Pincher
 Quara Sunken Quarter,mantassin tails,11489,,,,,1,Quara Mantassin
@@ -3622,11 +3627,6 @@ Banuta -3,soul orbs,5944,,,,,1,Nightmare
 Banuta -3,spiked iron balls,10408,,,,,1,Eternal Guardian
 Banuta -3,strands of medusa hair,,,,,,1,Medusa
 Banuta -3,ultimate health potions,7643,108,91,109,2026-09-14 21:18,1,Medusa|Phantasm
-Cult Carlin -2 x2,bolts,3446,2,1,3,2026-09-14 21:24,1,Vicious Squire
-Cult Carlin -2 x2,crossbows,3349,,,,,1,Vicious Squire
-Cult Carlin -2 x2,gold coins,,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar|Renegade Knight|Vicious Squire|Vile Grandmaster
-Cult Carlin -2 x2,meat,3577,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar|Vicious Squire|Vile Grandmaster
-Cult Carlin -2 x2,platinum coins,,,,,,1,Renegade Knight|Vile Grandmaster
 Drefia Elder Wyrms Test,books of necromantic rituals,,,,,,1,Necromancer
 Drefia Elder Wyrms Test,cheese and gold coins ,,,,,,1,Rat
 Drefia Elder Wyrms Test,dark rosaries,,,,,,1,Priestess
