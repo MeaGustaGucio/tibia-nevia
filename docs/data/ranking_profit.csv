@@ -22,7 +22,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 59711,Podzilla Quaras,"Oct 15, 2026 21:15",02:11h,131,1,MS 943,943,943,943,28031164,12820945,1981806,1958099,51760,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59711
 59882,Podzilla Quaras,"Oct 17, 2026 18:13",02:02h,122,1,MS 945,945,945,945,29488505,13539175,1977314,1903565,149955,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59882
 60703,Podzilla Quaras,"Oct 26, 2026 20:39",03:05h,185,1,MS 956,956,956,956,28366863,12803452,1958286,1903450,169078,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60703
-58722,Podzilla Quaras,"Oct 04, 2026 16:19",02:08h,128,1,MS 927,927,927,927,29493035,13840499,1956337,1948717,16254,1,1,0,https://www.hunt-analyser.com/hunt_sessions/58722
 59417,Podzilla Quaras,"Oct 12, 2026 21:17",02:01h,121,1,MS 939,939,939,939,29063626,13040761,1954927,1865270,180807,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59417
 59511,Podzilla Quaras,"Oct 13, 2026 20:55",02:36h,156,1,MS 940,940,940,940,26712118,11960106,1948262,1869206,205546,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59511
 59982,Podzilla Quaras,"Oct 18, 2026 20:16",02:05h,125,1,MS 949,949,949,949,27650597,12494184,1947420,1880906,138571,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59982
@@ -36,6 +35,7 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 63375,Asura Mirror,"Nov 28, 2026 02:40",00:45h,45,1,RP 725,725,725,725,10013981,6676064,1639605,1427493,159084,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63375
 62659,Podzilla Quaras,"Nov 22, 2026 17:44",05:36h,336,1,MS 993,993,993,993,40486495,9983137,1636692,-379849,11292631,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62659
 61578,After bones + East Bones - EK 680 (with Surrender),"Nov 07, 2026 14:14",01:01h,61,1,EK 680,680,680,680,7442279,5525027,1538811,1473641,66256,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61578
+63510,Weretigers -2,"Nov 29, 2026 22:00",01:01h,61,1,EK 432,432,432,432,6945972,3760628,1523322,1253438,274382,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63510
 58972,Podzilla Quaras,"Oct 07, 2026 13:17",01:00h,60,2,ED 936+EK 754,754,936,845,10870646,5853077,1514600,1055075,459525,1,1,0,https://www.hunt-analyser.com/hunt_sessions/58972
 61127,Weretigers -2,"Nov 01, 2026 18:15",00:41h,41,2,EM 296+EK 297,296,297,296,4187966,2936034,1451814,968599,330197,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61127
 63552,Roshamuul Prison (-3),"Nov 30, 2026 19:01",01:19h,79,4,MS 340+ED 320+RP 310+EK 354,310,354,331,4081196,2465140,1405369,551351,1124456,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63552
@@ -45,7 +45,7 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 62548,Podzilla Quaras,"Nov 21, 2026 15:21",08:28h,508,1,MS 988,988,988,988,28327458,7287459,1176776,-266228,12217426,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62548
 63547,Gazer Spectres,"Nov 30, 2026 11:31",00:30h,30,1,RP 727,727,727,727,5138280,3425520,1121518,788252,166633,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63547
 59413,Asura Mirror,"Oct 12, 2026 21:38",00:46h,46,1,EK 567,567,567,567,4918021,4918021,1116077,949586,127643,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59413
-58956,Ripper Spectre Solo MS +650,"Oct 04, 2026 15:36",01:32h,92,1,MS 655,655,655,655,4551026,3034131,1037744,830461,317834,1,1,0,https://www.hunt-analyser.com/hunt_sessions/58956
 61492,Weretiger -2,"Nov 06, 2026 16:57",00:58h,58,1,ED 476,476,476,476,5403345,3602230,1031803,988901,41472,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61492
 63380,Burster Spectres,"Nov 28, 2026 06:18",00:36h,36,1,RP 725,725,725,725,8208541,5472361,1029252,858643,102365,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63380
 59454,Werelion -1,"Oct 13, 2026 11:29",00:33h,33,1,RP 348,348,348,348,5352854,2551469,821309,484056,185489,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59454
+61121,Weretigers -1,"Nov 01, 2026 16:05",01:00h,60,1,EM 295,295,295,295,3854405,2569607,821167,509386,311781,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61121
