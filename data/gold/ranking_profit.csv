@@ -14,7 +14,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 59300,Podzilla Quaras,"Oct 11, 2026 11:39",02:07h,127,1,MS 936,936,936,936,31502081,13429385,2217153,2185351,67314,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59300
 62118,Podzilla Quaras,"Nov 15, 2026 19:59",01:06h,66,1,MS 978,978,978,978,32419752,15845984,2180985,2175420,6122,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62118
 62080,Podzilla Quaras,"Nov 15, 2026 11:31",01:11h,71,1,MS 978,978,978,978,34679223,14528994,2120660,2069768,60222,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62080
-58828,Podzilla Quaras,"Oct 05, 2026 20:32",02:04h,124,1,MS 929,929,929,929,31228334,13074860,2094855,2066325,58961,1,1,0,https://www.hunt-analyser.com/hunt_sessions/58828
 61283,Podzilla Quaras,"Nov 03, 2026 20:36",01:00h,60,1,MS 962,962,962,962,29897539,13287795,2087824,2027405,60419,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61283
 59008,Podzilla Quaras,"Oct 07, 2026 20:39",02:33h,153,1,MS 933,933,933,933,28458567,12463233,2065208,2046881,46734,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59008
 59231,Podzilla Quaras,"Oct 10, 2026 14:00",02:03h,123,1,MS 936,936,936,936,29202663,13004650,2020799,2004791,32814,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59231
@@ -49,3 +48,4 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 63380,Burster Spectres,"Nov 28, 2026 06:18",00:36h,36,1,RP 725,725,725,725,8208541,5472361,1029252,858643,102365,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63380
 59454,Werelion -1,"Oct 13, 2026 11:29",00:33h,33,1,RP 348,348,348,348,5352854,2551469,821309,484056,185489,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59454
 61121,Weretigers -1,"Nov 01, 2026 16:05",01:00h,60,1,EM 295,295,295,295,3854405,2569607,821167,509386,311781,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61121
+61317,Weretigers -1,"Nov 04, 2026 12:08",01:02h,62,1,EM 303,303,303,303,3807281,2538187,819110,533994,294620,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61317
