@@ -8,7 +8,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 59618,Forbiden garden - true feverbloom asura,"Oct 15, 2026 08:07",00:54h,54,2,ED 819+EK 810,810,819,814,7347175,4898352,2642360,2149067,443963,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59618
 60787,Podzilla Quaras - Bug Chain effect,"Oct 27, 2026 21:26",01:00h,60,1,MS 959,959,959,959,24217551,10763298,2315852,2300882,14970,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60787
 60153,Podzilla Quaras,"Oct 20, 2026 22:06",02:32h,152,1,MS 952,952,952,952,28609269,12806774,2241741,2205075,92885,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60153
-59300,Podzilla Quaras,"Oct 11, 2026 11:39",02:07h,127,1,MS 936,936,936,936,31502081,13429385,2217153,2185351,67314,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59300
 62118,Podzilla Quaras,"Nov 15, 2026 19:59",01:06h,66,1,MS 978,978,978,978,32419752,15845984,2180985,2175420,6122,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62118
 62080,Podzilla Quaras,"Nov 15, 2026 11:31",01:11h,71,1,MS 978,978,978,978,34679223,14528994,2120660,2069768,60222,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62080
 61283,Podzilla Quaras,"Nov 03, 2026 20:36",01:00h,60,1,MS 962,962,962,962,29897539,13287795,2087824,2027405,60419,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61283
@@ -19,7 +18,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 59417,Podzilla Quaras,"Oct 12, 2026 21:17",02:01h,121,1,MS 939,939,939,939,29063626,13040761,1954927,1865270,180807,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59417
 59511,Podzilla Quaras,"Oct 13, 2026 20:55",02:36h,156,1,MS 940,940,940,940,26712118,11960106,1948262,1869206,205546,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59511
 59982,Podzilla Quaras,"Oct 18, 2026 20:16",02:05h,125,1,MS 949,949,949,949,27650597,12494184,1947420,1880906,138571,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59982
-59321,Podzilla Quaras,"Oct 11, 2026 18:32",00:59h,59,1,MS 938,938,938,938,32332698,13080784,1943287,1927944,15087,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59321
 60848,Podzilla Quaras,"Oct 28, 2026 20:30",03:02h,182,1,MS 959,959,959,959,28414422,12783470,1928583,1905760,69229,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60848
 59900,Podzilla Quaras,"Oct 17, 2026 22:48",01:20h,80,1,MS 947,947,947,947,26046362,13301286,1908821,1857249,68763,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59900
 61141,Roshamuul West Mid,"Nov 02, 2026 01:12",01:31h,91,1,RP 510,510,510,510,8358584,5572393,1905728,1399041,768475,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61141
@@ -40,7 +38,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 59413,Asura Mirror,"Oct 12, 2026 21:38",00:46h,46,1,EK 567,567,567,567,4918021,4918021,1116077,949586,127643,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59413
 61492,Weretiger -2,"Nov 06, 2026 16:57",00:58h,58,1,ED 476,476,476,476,5403345,3602230,1031803,988901,41472,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61492
 63380,Burster Spectres,"Nov 28, 2026 06:18",00:36h,36,1,RP 725,725,725,725,8208541,5472361,1029252,858643,102365,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63380
-59454,Werelion -1,"Oct 13, 2026 11:29",00:33h,33,1,RP 348,348,348,348,5352854,2551469,821309,484056,185489,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59454
 61121,Weretigers -1,"Nov 01, 2026 16:05",01:00h,60,1,EM 295,295,295,295,3854405,2569607,821167,509386,311781,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61121
 61317,Weretigers -1,"Nov 04, 2026 12:08",01:02h,62,1,EM 303,303,303,303,3807281,2538187,819110,533994,294620,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61317
 59746,Werehyena South,"Oct 16, 2026 10:31",00:45h,45,1,MS 260,260,260,260,4974112,2558453,784364,681141,77417,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59746
@@ -49,3 +46,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61378,Hyaena Lairs (North),"Nov 05, 2026 12:22",00:21h,21,1,RP 263,263,263,263,3079940,1776220,619440,367925,88030,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61378
 61017,Gazer Spectre,"Oct 31, 2026 10:14",01:00h,60,1,ED 362,362,362,362,3131730,0,609726,533955,75771,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61017
 60902,Gazer Spectre,"Oct 29, 2026 18:37",00:16h,16,1,ED 361,361,361,361,3012187,0,587175,533265,14376,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60902
+61952,Gazer Spectre,"Nov 13, 2026 11:51",00:39h,39,1,ED 364,364,364,364,4221000,2012769,572154,535486,23834,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61952
+62299,Gazer Spectre,"Nov 19, 2026 00:18",00:44h,44,1,ED 366,366,366,366,4921817,2009700,521045,497839,17018,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62299
+59454,Werelion -1,"Oct 13, 2026 11:29",00:33h,33,0,,0,0,0,5352854,2551469,484056,484056,0,0,1,0,https://www.hunt-analyser.com/hunt_sessions/59454
