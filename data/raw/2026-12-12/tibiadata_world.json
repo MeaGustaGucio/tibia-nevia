@@ -1,0 +1,360 @@
+{
+ "world": {
+  "name": "Nevia",
+  "status": "online",
+  "players_online": 63,
+  "record_players": 1082,
+  "record_date": "2026-06-07T18:27:31Z",
+  "creation_date": "2023-08",
+  "location": "Europe",
+  "pvp_type": "Optional PvP",
+  "premium_only": false,
+  "transfer_type": "regular",
+  "world_quest_titles": [
+   "Winterlight Solstice",
+   "Orcsoberfest",
+   "Demon's Lullaby",
+   "Rise of Devovorga",
+   "Bewitched",
+   "The Great Expedition",
+   "The Lightbearer",
+   "The Colours of Magic",
+   "A Piece of Cake"
+  ],
+  "battleye_protected": true,
+  "battleye_date": "release",
+  "game_world_type": "regular",
+  "tournament_world_type": "",
+  "online_players": [
+   {
+    "name": "Aemulina Black",
+    "level": 170,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Aghorek",
+    "level": 43,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Antonio Paczteraz",
+    "level": 1073,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Aphari",
+    "level": 208,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Assassino de Honbra",
+    "level": 380,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Aveone",
+    "level": 107,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Bacacherio",
+    "level": 141,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Beerius",
+    "level": 735,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Benefit Seeker",
+    "level": 498,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Benyama",
+    "level": 651,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Beyko",
+    "level": 807,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Big Cactus",
+    "level": 1030,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Bzyczek of Zalewo",
+    "level": 285,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Carlo Bettoni",
+    "level": 628,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Coxidin",
+    "level": 1220,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Darktorn",
+    "level": 133,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Death Worker",
+    "level": 223,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Edor Leon",
+    "level": 262,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Elder Night Driver",
+    "level": 1153,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Els Patron",
+    "level": 244,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Erixonem",
+    "level": 148,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Etiek",
+    "level": 196,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Fala Calas",
+    "level": 203,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Frozekxd",
+    "level": 75,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Furiaszka",
+    "level": 545,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Gaad Dem",
+    "level": 1304,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Ghostlydragon",
+    "level": 940,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Jonas Holk",
+    "level": 129,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Kamilky",
+    "level": 101,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Kapikox",
+    "level": 142,
+    "vocation": "Sorcerer"
+   },
+   {
+    "name": "Kjojik",
+    "level": 79,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Kostas Hue",
+    "level": 862,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Kottinio",
+    "level": 46,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Limbooo",
+    "level": 44,
+    "vocation": "Paladin"
+   },
+   {
+    "name": "Loco Locco",
+    "level": 1130,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Macko Nasz Pantera",
+    "level": 244,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Mareczek Paladin",
+    "level": 666,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Marion Alcro",
+    "level": 31,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Mikopo",
+    "level": 353,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Miss Petetoo",
+    "level": 1375,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Monk Gucio",
+    "level": 308,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Naroko",
+    "level": 681,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Neber Remus",
+    "level": 92,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Oczko Ed",
+    "level": 125,
+    "vocation": "Druid"
+   },
+   {
+    "name": "Pabloo Ek",
+    "level": 589,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Paplpatine",
+    "level": 8,
+    "vocation": "Druid"
+   },
+   {
+    "name": "Primodo Coletorzin",
+    "level": 22,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Prokasty",
+    "level": 356,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Raf azz",
+    "level": 1140,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Rarye",
+    "level": 667,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Ruormald",
+    "level": 155,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Sarna Roe",
+    "level": 83,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Shiiin",
+    "level": 1109,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Shinuu",
+    "level": 186,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Sir Verins",
+    "level": 64,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Sosnowe",
+    "level": 1537,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Soul Hunter Apprentice",
+    "level": 50,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Tomosynas",
+    "level": 523,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Torqueti",
+    "level": 1142,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Vasco Pally",
+    "level": 497,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Verrilion Maglus",
+    "level": 35,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Zegan Abiss",
+    "level": 359,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Zokaphatone",
+    "level": 40,
+    "vocation": "Royal Paladin"
+   }
+  ]
+ },
+ "information": {
+  "api": {
+   "version": 4,
+   "release": "4.10.0",
+   "commit": "d53b603c7e235c45268bcf878ef2921b2356cf75"
+  },
+  "timestamp": "2026-12-12T05:04:01Z",
+  "tibia_urls": [
+   "https://www.tibia.com/community/?subtopic=worlds&world=Nevia"
+  ],
+  "status": {
+   "http_code": 200
+  }
+ }
+}
