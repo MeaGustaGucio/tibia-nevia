@@ -1,7 +1,7 @@
 id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lvl,xp_h,raw_xp_h,loot_h,balance_h,supplies_total,supplies_known,has_creature_stats,event_flag,url
 50318,Grim Reaper Yalahar,"Jul 03, 2026 23:26",01:00h,60,1,EK 247,247,247,247,11772750,2626250,343602,221570,122032,1,1,0,https://www.hunt-analyser.com/hunt_sessions/50318
 50364,Grim Reaper Yalahar,"Jul 04, 2026 12:27",00:30h,30,1,EK 253,253,253,253,10939500,2917200,406430,305720,50355,1,1,0,https://www.hunt-analyser.com/hunt_sessions/50364
-50574,Grim reaper Yalahar,"Jul 07, 2026 10:43",01:43h,103,1,RP 273,273,273,273,7795404,2957708,302500,-27834,567072,1,1,0,https://www.hunt-analyser.com/hunt_sessions/50574
+50574,Grim reaper Yalahar,"Jul 07, 2026 10:43",01:43h,103,1,,0,0,250,7795404,2957708,-27833,-27834,0,0,1,0,https://www.hunt-analyser.com/hunt_sessions/50574
 53745,Grim Reaper (Yalahar),"Aug 12, 2026 23:17",01:00h,60,1,EK 279,279,279,279,7256749,2863850,273241,167481,105760,1,1,0,https://www.hunt-analyser.com/hunt_sessions/53745
 61252,Yalahar Grim Reapers,"Nov 03, 2026 15:33",01:00h,60,1,EM 300,300,300,300,7029420,3356600,412576,262528,150048,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61252
 51722,Duo burried cathedral,"Jul 20, 2026 12:07",00:37h,37,2,EK 300+ED 199,199,300,250,6523629,3125691,1262110,437458,508535,1,1,0,https://www.hunt-analyser.com/hunt_sessions/51722
@@ -35,7 +35,7 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 44274,werehyena north,"Mar 02, 2026 16:30",01:03h,63,1,RP 243,243,243,243,3077437,2051624,608089,327649,294461,1,1,0,https://www.hunt-analyser.com/hunt_sessions/44274
 58896,Draken Walls North Solo EK,"Oct 06, 2026 20:04",01:01h,61,1,EK 247,247,247,247,2961368,1974245,606530,342032,268906,1,1,0,https://www.hunt-analyser.com/hunt_sessions/58896
 43559,werehyena -2 south,"Feb 14, 2026 01:12",00:35h,35,1,EM 201,201,201,201,2952334,1968222,484850,41895,258390,1,1,0,https://www.hunt-analyser.com/hunt_sessions/43559
-50582,40 min hyeans -2 south,"Jul 07, 2026 14:58",00:49h,49,1,RP 277,277,277,277,2952220,1968146,594542,340269,207656,1,1,0,https://www.hunt-analyser.com/hunt_sessions/50582
+50582,40 min hyeans -2 south,"Jul 07, 2026 14:58",00:49h,49,1,,0,0,250,2952220,1968146,340270,340269,0,0,1,0,https://www.hunt-analyser.com/hunt_sessions/50582
 58448,Pirats,"Oct 01, 2026 21:47",00:31h,31,1,EM 229,229,229,229,2934329,2043743,753608,610418,73981,1,1,0,https://www.hunt-analyser.com/hunt_sessions/58448
 43708,werehyena North,"Feb 18, 2026 04:57",00:49h,49,1,RP 221,221,221,221,2909123,1939416,661488,313829,283921,1,1,0,https://www.hunt-analyser.com/hunt_sessions/43708
 43747,Ripper Spectres,"Feb 18, 2026 22:06",02:07h,127,4,ED 213+EM 194+MS 271+EK 199,194,271,219,2564843,1709901,1069885,270626,1691764,1,1,0,https://www.hunt-analyser.com/hunt_sessions/43747

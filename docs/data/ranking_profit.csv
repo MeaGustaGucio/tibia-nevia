@@ -17,7 +17,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 59711,Podzilla Quaras,"Oct 15, 2026 21:15",02:11h,131,1,MS 943,943,943,943,28031164,12820945,1981806,1958099,51760,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59711
 59882,Podzilla Quaras,"Oct 17, 2026 18:13",02:02h,122,1,MS 945,945,945,945,29488505,13539175,1977314,1903565,149955,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59882
 60703,Podzilla Quaras,"Oct 26, 2026 20:39",03:05h,185,1,MS 956,956,956,956,28366863,12803452,1958286,1903450,169078,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60703
-59511,Podzilla Quaras,"Oct 13, 2026 20:55",02:36h,156,1,MS 940,940,940,940,26712118,11960106,1948262,1869206,205546,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59511
 59982,Podzilla Quaras,"Oct 18, 2026 20:16",02:05h,125,1,MS 949,949,949,949,27650597,12494184,1947420,1880906,138571,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59982
 60848,Podzilla Quaras,"Oct 28, 2026 20:30",03:02h,182,1,MS 959,959,959,959,28414422,12783470,1928583,1905760,69229,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60848
 59900,Podzilla Quaras,"Oct 17, 2026 22:48",01:20h,80,1,MS 947,947,947,947,26046362,13301286,1908821,1857249,68763,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59900
@@ -48,4 +47,5 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 60902,Gazer Spectre,"Oct 29, 2026 18:37",00:16h,16,1,ED 361,361,361,361,3012187,0,587175,533265,14376,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60902
 61952,Gazer Spectre,"Nov 13, 2026 11:51",00:39h,39,1,ED 364,364,364,364,4221000,2012769,572154,535486,23834,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61952
 62299,Gazer Spectre,"Nov 19, 2026 00:18",00:44h,44,1,ED 366,366,366,366,4921817,2009700,521045,497839,17018,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62299
-59454,Werelion -1,"Oct 13, 2026 11:29",00:33h,33,0,,0,0,0,5352854,2551469,484056,484056,0,0,1,0,https://www.hunt-analyser.com/hunt_sessions/59454
+60709,Grim Reaper,"Oct 27, 2026 11:37",00:15h,15,1,MS 317,317,317,317,5021940,2391400,466584,406208,15094,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60709
+61716,Gazer Spectre,"Nov 09, 2026 20:34",00:46h,46,1,ED 363,363,363,363,2910600,0,466152,419604,35686,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61716

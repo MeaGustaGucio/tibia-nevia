@@ -14,7 +14,7 @@ Asura cidadel -2,Silverfrost Sentinel,457.8,1,160,73244,small sapphires|214||pla
 Asura cidadel -2,Iceplume Strider,386.7,1,148,57226,small sapphires|214||platinum coins|—|
 Asura cidadel -2,True Frost Flower Asura,290.0,1,160,46400,
 Asura cidadel -2,True Midnight Asura,8.9,1,195,1733,
-Banuta -6,Hydra,157.6,1,92,14503,platinum coins|—||hydra heads|—||ham|—||gold coins|—|
+Banuta -6,Hydra,157.6,1,85,13400,platinum coins|—||hydra heads|—||ham|—||gold coins|—|
 Banuta -6,Eternal Guardian,191.8,1,31,5944,spiked iron balls|—||small stones|—||platinum coins|—||gold coins|—|
 Banuta -6,Medusa,162.4,1,31,5032,ultimate health potions|91||strands of medusa hair|—||platinum coins|—||great mana potions|—|
 Banuta -6,Serpent Spawn,108.2,1,36,3896,small sapphires|214||snake skins|—||green mushrooms|—||gold coins|—|
@@ -26,19 +26,18 @@ Barkless Solo,Barkless Devotee,356.6,1,4,1426,gold coins|—|
 Barkless Solo,Barkless Fanatic,332.1,1,4,1328,gold coins|—||fig leafs|—|
 Burster Spectre Darashia,Burster Spectre,627.9,1,85,53367,great spirit potions|113||platinum coins|—|
 Burster Spectres,Burster Spectre,911.7,1,85,77491,great spirit potions|113||platinum coins|—|
-Carlin Cults -3,Cult Believer,860.0,1,34,29240,meat|—||gold coins|—|
-Carlin Cults -3,Cult Enforcer,504.0,1,34,17136,meat|—||gold coins|—|
-Carlin Cults -3,Cult Scholar,436.0,1,34,14824,meat|—||gold coins|—|
+Carlin Cults -3,Cult Believer,860.0,1,29,24940,meat|—||gold coins|—|
+Carlin Cults -3,Cult Enforcer,504.0,1,29,14616,meat|—||gold coins|—|
+Carlin Cults -3,Cult Scholar,436.0,1,29,12644,meat|—||gold coins|—|
 Claustrophobic Inferno,Brachiodemon,363.0,1,645,234135,ultimate health potions|91||crystal coins|—|
 Claustrophobic Inferno,Infernal Demon,195.0,1,645,125775,ultimate health potions|91||gold ingots|—||crystal coins|—|
 Claustrophobic Inferno,Infernal Phantom,187.5,1,645,120937,terra rods|1560||ultimate health potions|91||crystal coins|—|
-Crypt Warrior,Crypt Warrior,712.0,1,46,32752,white mushrooms|—||unholy bones|—||soul orbs|—||platinum coins|—|
-Cult Carlin -2 x2,Cult Believer,331.5,1,34,11271,meat|—||gold coins|—|
-Cult Carlin -2 x2,Cult Enforcer,226.8,1,34,7710,meat|—||gold coins|—|
+Cult Carlin -2 x2,Cult Believer,331.5,1,29,9614,meat|—||gold coins|—|
+Cult Carlin -2 x2,Cult Enforcer,226.8,1,29,6576,meat|—||gold coins|—|
 Cult Carlin -2 x2,Vicious Squire,291.9,1,18,5253,bolts|1||meat|—||gold coins|—||crossbows|—|
 Cult Carlin -2 x2,Renegade Knight,200.3,1,18,3606,platinum coins|—||gold coins|—|
 Cult Carlin -2 x2,Vile Grandmaster,131.2,1,18,2361,platinum coins|—||meat|—||gold coins|—|
-Cult Carlin -2 x2,Cult Scholar,15.3,1,34,518,meat|—||gold coins|—|
+Cult Carlin -2 x2,Cult Scholar,15.3,1,29,442,meat|—||gold coins|—|
 Deeplings - Gray Island,Deepling Spellsinger,185.0,1,54,9990,spellsinger&#39;s seals|—||platinum coins|—||key to the Drowned Libraries|—||gold coins|—|
 Deeplings - Gray Island,Deepling Warrior,154.2,1,54,8325,great mana potions|—||great health potions|—||gold coins|—||deeptags|—|📦
 Deeplings - Gray Island,Deepling Guard,116.7,1,54,6300,platinum coins|—||great mana potions|—||great health potions|—||gold coins|—|
@@ -82,20 +81,20 @@ Gazer ED Solo,Gazer Spectre,600.0,1,85,51000,brown crystal splinters|263||small 
 Gazer ED Solo,Thanatursus,81.0,1,93,7533,halberds|274||platinum coins|—||meat|—||ham|—|
 Gazer Spectre,Gazer Spectre,473.3,6,85,40229,brown crystal splinters|263||small diamonds|241||small sapphires|214||platinum coins|—|
 Gazer Spectre,Thanatursus,5.9,4,93,551,halberds|274||platinum coins|—||meat|—||ham|—|
-Gazer Spectres,Gazer Spectre,638.8,2,85,54295,brown crystal splinters|263||small diamonds|241||small sapphires|214||platinum coins|—|
-Gazer Spectres,Thanatursus,91.6,2,93,8517,halberds|274||platinum coins|—||meat|—||ham|—|
-Grim Reaper,Grim Reaper,414.8,11,51,21153,demonic essence|898||gold coins|—||flasks of demonic blood|—|
-Grim Reaper,Nightmare Scion,23.8,4,63,1499,meat|—||gold coins|—|
-Grim Reaper,Nightmare,26.3,5,51,1342,demonic essence|898||soul orbs|—||scythe legs|—||ham|—|
+Gazer Spectres,Gazer Spectre,640.1,2,85,54406,brown crystal splinters|263||small diamonds|241||small sapphires|214||platinum coins|—|
+Gazer Spectres,Thanatursus,91.7,2,93,8526,halberds|274||platinum coins|—||meat|—||ham|—|
+Grim Reaper,Grim Reaper,414.3,11,51,21128,demonic essence|898||gold coins|—||flasks of demonic blood|—|
+Grim Reaper,Nightmare Scion,24.0,4,63,1513,meat|—||gold coins|—|
+Grim Reaper,Nightmare,26.7,5,51,1362,demonic essence|898||soul orbs|—||scythe legs|—||ham|—|
 Grim Reaper - Yalahar,Grim Reaper,432.7,1,51,22069,demonic essence|898||gold coins|—||flasks of demonic blood|—|
 Hyaena Lairs (North),Werehyaena Shaman,314.3,1,54,16971,small amethysts|172||werehyaena noses|—||platinum coins|—||great mana potions|—|
 Hyaena Lairs (North),Werehyaena,494.3,1,24,11862,halberds|274||werehyaena noses|—||platinum coins|—||meat|—|
-Hydra,Hydra,290.5,1,92,26728,platinum coins|—||hydra heads|—||ham|—||gold coins|—|
-Hydra,Terramite,12.6,1,92,1162,terramite legs|—|📦|gold coins|—|
-Hydra,Nomad,6.3,1,92,581,gold coins|—|
-Hydra,Wasp,3.2,1,92,290,
-Hydra,Bug,3.2,1,92,290,gold coins|—|
-Hydra,Bandit,3.2,1,92,290,brass shields|22||maces|—||leather legs|—||gold coins|—|
+Hydra,Hydra,290.5,1,85,24694,platinum coins|—||hydra heads|—||ham|—||gold coins|—|
+Hydra,Terramite,12.6,1,85,1073,terramite legs|—|📦|gold coins|—|
+Hydra,Nomad,6.3,1,85,536,gold coins|—|
+Hydra,Wasp,3.2,1,85,268,
+Hydra,Bug,3.2,1,85,268,gold coins|—|
+Hydra,Bandit,3.2,1,85,268,brass shields|22||maces|—||leather legs|—||gold coins|—|
 Medusa tower,Serpent Spawn,277.8,1,36,10001,small sapphires|214||snake skins|—||green mushrooms|—||gold coins|—|
 Medusa tower,Behemoth,237.4,1,36,8546,battle stones|128||assassin stars|4||platinum coins|—||meat|—|
 Medusa tower,Medusa,178.7,1,31,5539,ultimate health potions|91||strands of medusa hair|—||platinum coins|—||great mana potions|—|
@@ -148,9 +147,9 @@ Pirats,Pirat Cutthroat,586.5,1,52,30495,ice rapiers|684||great health potions|�
 Pirats,Pirat Bombardier,226.5,1,52,11775,great mana potions|—|
 Pirats,Pirat Scoundrel,211.0,1,52,10970,great mana potions|—|
 Pirats,Exotic Bat,1.9,1,29,56,platinum coins|—||green mushrooms|—||great mana potions|—||dark mushrooms|—|
-Podzilla Quaras,Quara Raider,628.9,42,109,68553,platinum coins|—|
-Podzilla Quaras,Quara Looter,387.7,42,109,42255,platinum coins|—|
-Podzilla Quaras,Quara Plunderer,312.9,42,109,34110,platinum coins|—|
+Podzilla Quaras,Quara Raider,629.1,42,109,68574,platinum coins|—|
+Podzilla Quaras,Quara Looter,387.9,42,109,42280,platinum coins|—|
+Podzilla Quaras,Quara Plunderer,313.1,42,109,34123,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Raider,616.0,1,109,67144,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Looter,461.0,1,109,50249,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Plunderer,326.0,1,109,35534,platinum coins|—|
@@ -162,16 +161,16 @@ Quaras Podzilla,Quara Looter,494.5,3,109,53905,platinum coins|—|
 Quaras Podzilla,Quara Plunderer,330.3,3,109,36003,platinum coins|—|
 Ripper Spectre Solo MS +650,Ripper Spectre,386.7,1,101,39060,great spirit potions|113||two handed swords|—||platinum coins|—|
 Ripper Spectre Solo MS +650,Arachnophobica,340.4,1,101,34383,great spirit potions|113||platinum coins|—|
-Roshamuul DP,Choking Fear,776.8,2,111,86228,brown crystal splinters|263||great spirit potions|113||ultimate health potions|91||platinum coins|—|
-Roshamuul DP,Retching Horror,723.1,2,111,80264,pools of chitinous glue|—||platinum coins|—||great mana potions|—||great health potions|—|
-Roshamuul DP,Silencer,310.2,2,109,33815,silencer claws|3804|🧪|platinum coins|—||gold coins|—|
-Roshamuul DP,Frazzlemaw,283.2,2,109,30867,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
-Roshamuul Prison (-3),Demon Outcast,425.8,2,132,56204,small diamonds|241||small sapphires|214||small emeralds|161||ultimate health potions|91|
-Roshamuul Prison (-3),Blightwalker,28.5,2,1841,52552,hailstorm rods|2623||demonic essence|898||ultimate health potions|91||blank runes|7|
-Roshamuul Prison (-3),Plaguesmith,189.5,2,132,25013,battle hammers|112||two handed swords|—||steel shields|—||pieces of iron|—|
-Roshamuul Prison (-3),Dark Torturer,184.9,2,132,24410,soul orbs|—||platinum coins|—||ham|—||great mana potions|—|
-Roshamuul Prison (-3),Hellhound,35.1,2,195,6838,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
-Roshamuul Prison (-3),Juggernaut,37.8,2,132,4983,demonic essence|898||small diamonds|241||small amethysts|172||small emeralds|161|
+Roshamuul DP,Choking Fear,775.2,2,111,86046,brown crystal splinters|263||great spirit potions|113||ultimate health potions|91||platinum coins|—|
+Roshamuul DP,Retching Horror,724.6,2,111,80425,pools of chitinous glue|—||platinum coins|—||great mana potions|—||great health potions|—|
+Roshamuul DP,Silencer,308.0,2,109,33576,silencer claws|3804|🧪|platinum coins|—||gold coins|—|
+Roshamuul DP,Frazzlemaw,288.1,2,109,31401,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
+Roshamuul Prison (-3),Demon Outcast,431.7,2,121,52236,small diamonds|241||small sapphires|214||small emeralds|161||ultimate health potions|91|
+Roshamuul Prison (-3),Blightwalker,30.0,2,920,27586,hailstorm rods|2623||demonic essence|898||ultimate health potions|91||blank runes|7|
+Roshamuul Prison (-3),Plaguesmith,192.0,2,121,23232,battle hammers|112||two handed swords|—||steel shields|—||pieces of iron|—|
+Roshamuul Prison (-3),Dark Torturer,187.4,2,121,22678,soul orbs|—||platinum coins|—||ham|—||great mana potions|—|
+Roshamuul Prison (-3),Hellhound,35.7,2,195,6966,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+Roshamuul Prison (-3),Juggernaut,38.1,2,121,4615,demonic essence|898||small diamonds|241||small amethysts|172||small emeralds|161|
 Roshamuul Prison (-3),Frazzlemaw,3.0,1,109,331,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
 Roshamuul Prison (-3),Nightmare,0.8,1,51,38,demonic essence|898||soul orbs|—||scythe legs|—||ham|—|
 Roshamuul Shock Heads,Frazzlemaw,332.0,1,109,36188,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
@@ -202,7 +201,7 @@ True asuras,True Dawnfire Asura,488.3,5,195,95222,
 True asuras,Hellhound,150.4,5,195,29324,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
 True asuras,True Frost Flower Asura,129.9,5,160,20780,
 True asuras,Frost Flower Asura,5.0,1,63,315,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
-True asuras,Nomad,1.1,3,92,100,gold coins|—|
+True asuras,Nomad,1.1,3,85,92,gold coins|—|
 True asuras,Midnight Asura,1.0,1,63,63,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 True asuras,Hellspawn,1.0,1,63,63,hellspawn tails|—||great health potions|—||gold coins|—|
 True asuras,Dawnfire Asura,1.0,1,63,63,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
@@ -226,15 +225,15 @@ Weretiger -2,Cobra,1.0,1,81,83,
 Weretigers -1,Cunning Werepanther,354.8,2,81,28736,platinum coins|—||gold coins|—|
 Weretigers -1,Weretiger,200.0,2,81,16198,weretiger teeth|—||platinum coins|—||gold coins|—|
 Weretigers -1,White Weretiger,95.8,2,81,7763,weretiger teeth|—||platinum coins|—||gold coins|—|
-Weretigers -2,Cunning Werepanther,541.7,3,81,43876,platinum coins|—||gold coins|—|
-Weretigers -2,Weretiger,320.9,3,81,25995,weretiger teeth|—||platinum coins|—||gold coins|—|
-Weretigers -2,White Weretiger,184.7,3,81,14963,weretiger teeth|—||platinum coins|—||gold coins|—|
+Weretigers -2,Cunning Werepanther,541.0,3,81,43822,platinum coins|—||gold coins|—|
+Weretigers -2,Weretiger,320.3,3,81,25941,weretiger teeth|—||platinum coins|—||gold coins|—|
+Weretigers -2,White Weretiger,184.5,3,81,14941,weretiger teeth|—||platinum coins|—||gold coins|—|
 Weretigers -2,Werecrocodile,10.2,1,46,471,werecrocodile tongues|—||platinum coins|—||gold coins|—|
 Weretigers -2,Werepanther,8.8,1,46,403,werepanther claws|—||platinum coins|—||gold coins|—|
 Weretigers -2,White Tiger,6.3,2,46,290,meat and striped fur |—|
 Weretigers -2,Crocodile,4.4,1,46,201,pieces of crocodile leather|—||ham|—||gold coins|—|
 Weretigers -2,Feral Werecrocodile,2.9,1,46,134,werecrocodile tongues|—||platinum coins|—||gold coins|—|
-Weretigers -2,Nomad,1.5,1,92,134,gold coins|—|
+Weretigers -2,Nomad,1.5,1,85,124,gold coins|—|
 Weretigers -2,Tiger,1.5,1,46,67,meat and striped fur |—|
 Weretigers -2,Scorpion,1.5,1,46,67,
 Weretigers -2,Parder,1.5,1,46,67,red crystal fragments|—||parder teeth|—||parder furs|—||ham|—|
@@ -269,22 +268,22 @@ asuras,Hellspawn,207.9,1,63,13098,hellspawn tails|—||great health potions|—|
 asuras,True Midnight Asura,29.3,1,195,5713,
 asuras,Frost Flower Asura,82.3,1,63,5186,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
 asuras,True Dawnfire Asura,20.9,1,195,4081,
-dark faun cave,Dark Faun,227.4,1,15,3410,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
-dark faun cave,Twisted Pooka,203.7,1,15,3055,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
-dark faun cave,Boogy,55.3,1,15,828,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
-dark faun cave,Faun,12.6,1,30,378,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fresh fruit|—|
-dark faun cave,Swan Maiden,9.5,1,30,284,wild flowers|—|📦|gold coins|—||colourful snail shell|—|📦
-dark faun cave,Nymph,6.3,1,30,189,wild flowers|—|📦|gold coins|—||fresh fruit|—||dandelion seeds|—|📦
-dark faun cave,Wisp,1.6,1,30,47,
-feyrist,Nymph,80.0,1,30,2400,wild flowers|—|📦|gold coins|—||fresh fruit|—||dandelion seeds|—|📦
-feyrist,Pixie,76.9,1,30,2307,wild flowers|—|📦|gold coins|—||fresh fruit|—||dandelion seeds|—|📦
-feyrist,Faun,70.8,1,30,2123,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fresh fruit|—|
-feyrist,Pooka,67.7,1,30,2030,strong health potions|4||shimmering beetles|—|📦|gold coins|—||carrots|—|
-feyrist,Dark Faun,92.3,1,15,1384,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
-feyrist,Twisted Pooka,90.8,1,15,1361,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
-feyrist,Swan Maiden,38.5,1,30,1153,wild flowers|—|📦|gold coins|—||colourful snail shell|—|📦
-feyrist,Boogy,21.5,1,15,323,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
-feyrist,Wisp,9.2,1,30,276,
+dark faun cave,Dark Faun,227.4,1,14,3183,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
+dark faun cave,Twisted Pooka,203.7,1,14,2851,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
+dark faun cave,Boogy,55.3,1,14,773,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
+dark faun cave,Faun,12.6,1,28,353,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fresh fruit|—|
+dark faun cave,Swan Maiden,9.5,1,28,265,wild flowers|—|📦|gold coins|—||colourful snail shell|—|📦
+dark faun cave,Nymph,6.3,1,28,176,wild flowers|—|📦|gold coins|—||fresh fruit|—||dandelion seeds|—|📦
+dark faun cave,Wisp,1.6,1,28,44,
+feyrist,Nymph,80.0,1,28,2240,wild flowers|—|📦|gold coins|—||fresh fruit|—||dandelion seeds|—|📦
+feyrist,Pixie,76.9,1,28,2153,wild flowers|—|📦|gold coins|—||fresh fruit|—||dandelion seeds|—|📦
+feyrist,Faun,70.8,1,28,1981,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fresh fruit|—|
+feyrist,Pooka,67.7,1,28,1895,strong health potions|4||shimmering beetles|—|📦|gold coins|—||carrots|—|
+feyrist,Dark Faun,92.3,1,14,1292,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
+feyrist,Twisted Pooka,90.8,1,14,1270,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
+feyrist,Swan Maiden,38.5,1,28,1076,wild flowers|—|📦|gold coins|—||colourful snail shell|—|📦
+feyrist,Boogy,21.5,1,14,301,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
+feyrist,Wisp,9.2,1,28,258,
 |RAPID| Lava Lurkers,Ravenous Lava Lurker,597.0,1,,,
 ❄️ Iceplume Strider – Bounty Hunt,Silverfrost Sentinel,375.7,1,160,60118,small sapphires|214||platinum coins|—|
 ❄️ Iceplume Strider – Bounty Hunt,Iceplume Strider,352.1,1,148,52115,small sapphires|214||platinum coins|—|
