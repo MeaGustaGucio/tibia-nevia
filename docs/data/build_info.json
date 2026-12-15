@@ -1,16 +1,16 @@
 {
- "date": "2026-12-14",
- "hunts": 77,
- "hunts_exp": 347,
+ "date": "2026-12-15",
+ "hunts": 76,
+ "hunts_exp": 349,
  "recent_days": 60,
  "recent_days_exp": 365,
  "price_items": 73,
- "spawn_items": 3702,
+ "spawn_items": 3712,
  "tagged_items": 548,
  "events_days": 8,
  "events_excluded": 6,
  "sessions_le31d": 30,
- "sessions_le62d": 80,
+ "sessions_le62d": 79,
  "manual_prices": {
   "Rope Belt": 4526
  }

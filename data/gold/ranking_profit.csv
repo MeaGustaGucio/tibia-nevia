@@ -1,11 +1,9 @@
 id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lvl,xp_h,raw_xp_h,loot_h,balance_h,supplies_total,supplies_known,has_creature_stats,event_flag,url
 61177,True asuras,"Nov 02, 2026 16:43",00:40h,40,2,ED 842+EK 833,833,842,838,14837728,10868920,3478126,3062976,276767,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61177
 61209,Roshamuul DP,"Nov 02, 2026 20:45",02:25h,145,1,RP 1130,1130,1130,1130,14712157,9602113,3176488,2901167,665358,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61209
-59667,asura e infernatil,"Oct 15, 2026 18:38",01:07h,67,1,RP 1177,1177,1177,1177,3431723,3265179,2958918,2679829,311649,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59667
 63890,Roshamuul DP,"Dec 05, 2026 06:09",02:19h,139,1,RP 1155,1155,1155,1155,20680666,10234472,2918718,2648554,625878,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63890
 60003,True asuras,"Oct 19, 2026 16:03",01:00h,60,2,ED 828+EK 819,819,828,824,8398778,5599385,2868864,2486948,381916,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60003
 60813,Roshamuul West Mid,"Oct 28, 2026 13:19",01:00h,60,1,RP 505,505,505,505,11890717,7927146,2679129,2011827,667302,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60813
-59618,Forbiden garden - true feverbloom asura,"Oct 15, 2026 08:07",00:54h,54,2,ED 819+EK 810,810,819,814,7347175,4898352,2642360,2149067,443963,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59618
 64293,Podzilla Quaras,"Dec 11, 2026 21:11",02:09h,129,1,MS 999,999,999,999,35900127,15276584,2401588,2395482,13127,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64293
 60787,Podzilla Quaras - Bug Chain effect,"Oct 27, 2026 21:26",01:00h,60,1,MS 959,959,959,959,24217551,10763298,2315852,2300882,14970,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60787
 60153,Podzilla Quaras,"Oct 20, 2026 22:06",02:32h,152,1,MS 952,952,952,952,28609269,12806774,2241741,2205075,92885,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60153
@@ -14,7 +12,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61283,Podzilla Quaras,"Nov 03, 2026 20:36",01:00h,60,1,MS 962,962,962,962,29897539,13287795,2087824,2027405,60419,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61283
 64267,Roshamuul Prison (-3),"Dec 11, 2026 20:22",00:38h,38,4,MS 343+ED 330+RP 315+EK 367,315,367,339,7013148,3109395,2064272,975917,689291,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64267
 60336,Podzilla Quaras,"Oct 22, 2026 21:07",02:34h,154,1,MS 952,952,952,952,25405578,12296280,2011129,1932429,201996,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60336
-59711,Podzilla Quaras,"Oct 15, 2026 21:15",02:11h,131,1,MS 943,943,943,943,28031164,12820945,1981806,1958099,51760,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59711
 59882,Podzilla Quaras,"Oct 17, 2026 18:13",02:02h,122,1,MS 945,945,945,945,29488505,13539175,1977314,1903565,149955,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59882
 60703,Podzilla Quaras,"Oct 26, 2026 20:39",03:05h,185,1,MS 956,956,956,956,28366863,12803452,1958286,1903450,169078,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60703
 59982,Podzilla Quaras,"Oct 18, 2026 20:16",02:05h,125,1,MS 949,949,949,949,27650597,12494184,1947420,1880906,138571,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59982
@@ -49,3 +46,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 62299,Gazer Spectre,"Nov 19, 2026 00:18",00:44h,44,1,ED 366,366,366,366,4921817,2009700,521045,497839,17018,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62299
 60709,Grim Reaper,"Oct 27, 2026 11:37",00:15h,15,1,MS 317,317,317,317,5021940,2391400,466584,406208,15094,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60709
 61716,Gazer Spectre,"Nov 09, 2026 20:34",00:46h,46,1,ED 363,363,363,363,2910600,0,466152,419604,35686,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61716
+64394,Oramond Mino (Plains),"Dec 14, 2026 05:24",00:27h,27,1,ED 149,149,149,149,2683766,1597511,454291,178168,124255,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64394
+63018,Deeplings - Gray Island,"Nov 24, 2026 17:16",01:12h,72,1,EK 170,170,170,170,742095,742095,436825,344485,110807,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63018
+61252,Yalahar Grim Reapers,"Nov 03, 2026 15:33",01:00h,60,1,EM 300,300,300,300,7029420,3356600,412576,262528,150048,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61252

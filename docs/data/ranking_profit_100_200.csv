@@ -1,4 +1,5 @@
 id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lvl,xp_h,raw_xp_h,loot_h,balance_h,supplies_total,supplies_known,has_creature_stats,event_flag,url
+64394,Oramond Mino (Plains),"Dec 14, 2026 05:24",00:27h,27,1,ED 149,149,149,149,2683766,1597511,454291,178168,124255,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64394
 63018,Deeplings - Gray Island,"Nov 24, 2026 17:16",01:12h,72,1,EK 170,170,170,170,742095,742095,436825,344485,110807,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63018
 63188,Oramond/West Plains,"Nov 25, 2026 18:37",00:50h,50,1,EK 174,174,174,174,1372806,1372806,336250,182608,128034,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63188
 63458,feyrist,"Nov 29, 2026 05:11",00:39h,39,1,MS 110,110,110,110,596307,397538,219743,136970,53802,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63458
@@ -9,3 +10,4 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 63287,Barkless Solo,"Nov 26, 2026 23:27",01:11h,71,1,EK 177,177,177,177,2261473,1615366,45705,-116339,191751,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63287
 63438,Barkless Fullwaste,"Nov 29, 2026 03:32",01:35h,95,1,EK 184,184,184,184,2668809,1413378,31547,-129671,255260,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63438
 63951,|RAPID| Lava Lurkers,"Dec 06, 2026 10:13",01:00h,60,1,ED 138,138,138,138,6786265,2396703,0,-198432,198432,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63951
+64392,Lava Lurkers,"Dec 14, 2026 04:20",00:40h,40,1,ED 149,149,149,149,5110578,2334600,0,-180003,120002,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64392
