@@ -36,7 +36,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 63380,Burster Spectres,"Nov 28, 2026 06:18",00:36h,36,1,RP 725,725,725,725,8208541,5472361,1029252,858643,102365,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63380
 61121,Weretigers -1,"Nov 01, 2026 16:05",01:00h,60,1,EM 295,295,295,295,3854405,2569607,821167,509386,311781,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61121
 61317,Weretigers -1,"Nov 04, 2026 12:08",01:02h,62,1,EM 303,303,303,303,3807281,2538187,819110,533994,294620,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61317
-59746,Werehyena South,"Oct 16, 2026 10:31",00:45h,45,1,MS 260,260,260,260,4974112,2558453,784364,681141,77417,1,1,0,https://www.hunt-analyser.com/hunt_sessions/59746
 61166,Gazer ED Solo,"Nov 02, 2026 09:36",01:00h,60,1,ED 298,298,298,298,4569652,3046435,778289,480865,297424,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61166
 61419,Oramond Demon,"Nov 05, 2026 19:18",00:35h,35,1,ED 475,475,475,475,2333264,1555512,662062,566811,55563,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61419
 61378,Hyaena Lairs (North),"Nov 05, 2026 12:22",00:21h,21,1,RP 263,263,263,263,3079940,1776220,619440,367925,88030,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61378
@@ -49,3 +48,4 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 64394,Oramond Mino (Plains),"Dec 14, 2026 05:24",00:27h,27,1,ED 149,149,149,149,2683766,1597511,454291,178168,124255,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64394
 63018,Deeplings - Gray Island,"Nov 24, 2026 17:16",01:12h,72,1,EK 170,170,170,170,742095,742095,436825,344485,110807,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63018
 61252,Yalahar Grim Reapers,"Nov 03, 2026 15:33",01:00h,60,1,EM 300,300,300,300,7029420,3356600,412576,262528,150048,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61252
+60328,Grim Reaper,"Oct 23, 2026 08:59",00:17h,17,1,MS 314,314,314,314,3142069,2094712,410121,371802,10857,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60328
