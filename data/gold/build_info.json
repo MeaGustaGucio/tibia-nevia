@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "hunts": 71,
+ "date": "2026-12-18",
+ "hunts": 69,
  "hunts_exp": 349,
  "recent_days": 60,
  "recent_days_exp": 365,
@@ -10,7 +10,7 @@
  "events_days": 10,
  "events_excluded": 6,
  "sessions_le31d": 27,
- "sessions_le62d": 76,
+ "sessions_le62d": 75,
  "manual_prices": {
   "Rope Belt": 4526
  }
