@@ -2,7 +2,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61177,True asuras,"Nov 02, 2026 16:43",00:40h,40,2,ED 842+EK 833,833,842,838,14837728,10868920,3478126,3062976,276767,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61177
 61209,Roshamuul DP,"Nov 02, 2026 20:45",02:25h,145,1,RP 1130,1130,1130,1130,14712157,9602113,3176488,2901167,665358,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61209
 63890,Roshamuul DP,"Dec 05, 2026 06:09",02:19h,139,1,RP 1155,1155,1155,1155,20680666,10234472,2918718,2648554,625878,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63890
-60003,True asuras,"Oct 19, 2026 16:03",01:00h,60,2,ED 828+EK 819,819,828,824,8398778,5599385,2868864,2486948,381916,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60003
 60813,Roshamuul West Mid,"Oct 28, 2026 13:19",01:00h,60,1,RP 505,505,505,505,11890717,7927146,2679129,2011827,667302,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60813
 64293,Podzilla Quaras,"Dec 11, 2026 21:11",02:09h,129,1,MS 999,999,999,999,35900127,15276584,2401588,2395482,13127,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64293
 60787,Podzilla Quaras - Bug Chain effect,"Oct 27, 2026 21:26",01:00h,60,1,MS 959,959,959,959,24217551,10763298,2315852,2300882,14970,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60787
@@ -49,3 +48,4 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 60711,Grim Reaper,"Oct 27, 2026 12:06",00:16h,16,1,MS 317,317,317,317,4863993,2316187,374422,299868,19881,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60711
 61145,Grim Reaper,"Nov 02, 2026 10:51",00:17h,17,1,MS 325,325,325,325,3934852,2623235,373387,322351,14460,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61145
 63948,Carlin Cults -3,"Dec 06, 2026 11:29",00:15h,15,1,ED 501,501,501,501,1821716,1718600,371924,334548,9344,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63948
+61904,Grim Reaper,"Nov 13, 2026 07:39",00:17h,17,1,MS 330,330,330,330,6266424,2203764,366046,310150,15837,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61904
