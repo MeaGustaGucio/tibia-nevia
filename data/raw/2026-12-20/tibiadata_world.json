@@ -1,0 +1,440 @@
+{
+ "world": {
+  "name": "Nevia",
+  "status": "online",
+  "players_online": 79,
+  "record_players": 1082,
+  "record_date": "2026-06-07T18:27:31Z",
+  "creation_date": "2023-08",
+  "location": "Europe",
+  "pvp_type": "Optional PvP",
+  "premium_only": false,
+  "transfer_type": "regular",
+  "world_quest_titles": [
+   "Winterlight Solstice",
+   "Orcsoberfest",
+   "Demon's Lullaby",
+   "Rise of Devovorga",
+   "Bewitched",
+   "The Great Expedition",
+   "The Lightbearer",
+   "The Colours of Magic",
+   "A Piece of Cake"
+  ],
+  "battleye_protected": true,
+  "battleye_date": "release",
+  "game_world_type": "regular",
+  "tournament_world_type": "",
+  "online_players": [
+   {
+    "name": "Amy Middas",
+    "level": 44,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Anaszpanica",
+    "level": 1204,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Arcyklamca",
+    "level": 19,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Astral Zefir",
+    "level": 73,
+    "vocation": "Druid"
+   },
+   {
+    "name": "Athuro",
+    "level": 16,
+    "vocation": "Monk"
+   },
+   {
+    "name": "Atzelander",
+    "level": 527,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Avaricia",
+    "level": 603,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Bashia",
+    "level": 292,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Bass Druide",
+    "level": 417,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Bellatrix Justholy",
+    "level": 676,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Beme Lurack",
+    "level": 83,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Brytek Pol",
+    "level": 121,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Bunji Coco",
+    "level": 847,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Celinea",
+    "level": 29,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Cleve Monk",
+    "level": 1127,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Don Darwo",
+    "level": 60,
+    "vocation": "Sorcerer"
+   },
+   {
+    "name": "Don Oetam",
+    "level": 22,
+    "vocation": "Sorcerer"
+   },
+   {
+    "name": "Eagle Stormsbane",
+    "level": 663,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Eastwood Warrior",
+    "level": 207,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Edgy Lad",
+    "level": 532,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Eldaris",
+    "level": 1107,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Elver Imronth",
+    "level": 145,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Faiko Kalia",
+    "level": 1176,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "First Time Here",
+    "level": 460,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Goromcy rumun",
+    "level": 300,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Hellfire Dawid",
+    "level": 1009,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Helsox",
+    "level": 28,
+    "vocation": "Monk"
+   },
+   {
+    "name": "Indila Archer",
+    "level": 101,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Jarl Hammerlord",
+    "level": 449,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Jeanne Micia Jehurrde",
+    "level": 704,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Kafkacoli",
+    "level": 1131,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Kala Gair",
+    "level": 67,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Khada Alclanos",
+    "level": 79,
+    "vocation": "Paladin"
+   },
+   {
+    "name": "King Aran",
+    "level": 1227,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Kobias Almos",
+    "level": 138,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Lara Joas",
+    "level": 431,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Last Kyski",
+    "level": 511,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Lephi Hold Fiver",
+    "level": 20,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Luminous Path",
+    "level": 386,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Maly Mati",
+    "level": 83,
+    "vocation": "Sorcerer"
+   },
+   {
+    "name": "Mistrz Plaskacz Zen",
+    "level": 128,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Monk Gucio",
+    "level": 312,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Monk Ogorek",
+    "level": 362,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Mood Tulf",
+    "level": 32,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Nagrzybowana",
+    "level": 648,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Nigdy Wiiecej",
+    "level": 219,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Olinq",
+    "level": 89,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Onthre the Brave",
+    "level": 136,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Pappaviktor",
+    "level": 156,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Prokasty",
+    "level": 362,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Quackii",
+    "level": 385,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Ravelion",
+    "level": 248,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Rena Zegis",
+    "level": 1160,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Royal Vicius",
+    "level": 879,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Ruormald",
+    "level": 160,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Scribe Desire",
+    "level": 56,
+    "vocation": "Druid"
+   },
+   {
+    "name": "Shyra Shin",
+    "level": 8,
+    "vocation": "Sorcerer"
+   },
+   {
+    "name": "Sillf Mart",
+    "level": 25,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Sir Dashek",
+    "level": 1471,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Skin Fron",
+    "level": 14,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Sosnowe",
+    "level": 1543,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Suchatronix",
+    "level": 480,
+    "vocation": "Exalted Monk"
+   },
+   {
+    "name": "Sztanko",
+    "level": 25,
+    "vocation": "Paladin"
+   },
+   {
+    "name": "Tatiana Aquarela",
+    "level": 168,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "This Cucumba",
+    "level": 123,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Tika ta",
+    "level": 23,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Tomosynas",
+    "level": 528,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Tornde",
+    "level": 605,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Twardodzioby",
+    "level": 353,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Uaeh",
+    "level": 44,
+    "vocation": "Elder Druid"
+   },
+   {
+    "name": "Vasco Pally",
+    "level": 503,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Villgaxs",
+    "level": 97,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Weseke",
+    "level": 976,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Xarabian",
+    "level": 52,
+    "vocation": "Master Sorcerer"
+   },
+   {
+    "name": "Xemon Syraverio",
+    "level": 257,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Zayr vortex",
+    "level": 9,
+    "vocation": "Knight"
+   },
+   {
+    "name": "Zegan Abiss",
+    "level": 362,
+    "vocation": "Elite Knight"
+   },
+   {
+    "name": "Zelu Zelowski",
+    "level": 170,
+    "vocation": "Royal Paladin"
+   },
+   {
+    "name": "Zgazuzu",
+    "level": 183,
+    "vocation": "Elite Knight"
+   }
+  ]
+ },
+ "information": {
+  "api": {
+   "version": 4,
+   "release": "4.10.0",
+   "commit": "d53b603c7e235c45268bcf878ef2921b2356cf75"
+  },
+  "timestamp": "2026-12-20T05:01:54Z",
+  "tibia_urls": [
+   "https://www.tibia.com/community/?subtopic=worlds&world=Nevia"
+  ],
+  "status": {
+   "http_code": 200
+  }
+ }
+}

@@ -872,6 +872,8 @@ dark faun cave,gold coins,,,,,,1,Boogy|Dark Faun|Faun|Nymph|Swan Maiden|Twisted 
 dark faun cave,shimmering beetles,25693,,,,,1,Boogy|Dark Faun|Faun|Twisted Pooka
 dark faun cave,strong health potions,236,10,4,11,2026-09-14 21:18,1,Boogy|Dark Faun|Faun|Twisted Pooka
 dark faun cave,wild flowers,25691,,,,,1,Nymph|Swan Maiden
+Barkless Fanatic / Rapidrespawn,fig leafs,25742,,,,,1,Barkless Fanatic
+Barkless Fanatic / Rapidrespawn,gold coins,,,,,,1,Barkless Devotee|Barkless Fanatic
 DL POI,crossbows,3349,,,,,1,Dragon
 DL POI,dragon ham,3583,,,,,1,Dragon|Dragon Lord
 DL POI,dragon&#39;s tails,,,,,,1,Dragon
@@ -1877,7 +1879,7 @@ Quara Sunken Quarter,quara tentacles,11487,,,,,1,Quara Constrictor
 Quaras duo,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Quara (bestiary),platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Quara Podzilla,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
-Podzilla Quaras,platinum coins,,,,,,43,Quara Looter|Quara Plunderer|Quara Raider
+Podzilla Quaras,platinum coins,,,,,,44,Quara Looter|Quara Plunderer|Quara Raider
 Quaras Podzilla,platinum coins,,,,,,3,Quara Looter|Quara Plunderer|Quara Raider
 Teste 1 Quara Podizilla,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
 Teste 2 Quara Podizilla,platinum coins,,,,,,1,Quara Looter|Quara Plunderer|Quara Raider
@@ -2410,6 +2412,8 @@ Orc Cults Edron,strong health potions,236,10,4,11,2026-09-14 21:18,1,Orc Cult In
 Orc Cults Edron,studded legs,3362,,,,,1,Orc Spearman
 Orc Cults Edron,throwing knives,,,,,,1,Orc Leader
 Orc Cults Edron,warrior helmets,3369,4869,4487,4870,2026-09-14 21:12,1,Orc Cult Fanatic
+Carlin Cults -3,gold coins,,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar
+Carlin Cults -3,meat,3577,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar
 Edron vampire lair,bones,22159,,,,,1,Bonebeast|Skeleton Warrior
 Edron vampire lair,bony tails,10277,,183,,2026-09-14 21:32,1,Bonebeast
 Edron vampire lair,books of necromantic rituals,,,,,,1,Necromancer
@@ -3697,10 +3701,6 @@ Banuta -3,soul orbs,5944,,,,,1,Nightmare
 Banuta -3,spiked iron balls,10408,,,,,1,Eternal Guardian
 Banuta -3,strands of medusa hair,,,,,,1,Medusa
 Banuta -3,ultimate health potions,7643,108,91,109,2026-09-14 21:18,1,Medusa|Phantasm
-Barkless Fanatic / Rapidrespawn,fig leafs,25742,,,,,1,Barkless Fanatic
-Barkless Fanatic / Rapidrespawn,gold coins,,,,,,1,Barkless Devotee|Barkless Fanatic
-Carlin Cults -3,gold coins,,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar
-Carlin Cults -3,meat,3577,,,,,1,Cult Believer|Cult Enforcer|Cult Scholar
 Oramond Mino (Plains),blank runes,3147,,7,,2026-09-14 21:19,1,Minotaur Hunter
 Oramond Mino (Plains),gold coins,,,,,,1,Blood Beast|Minotaur Hunter|Mooh'Tah Warrior
 Oramond Mino (Plains),hunting spears,3347,,,,,1,Minotaur Hunter
