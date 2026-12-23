@@ -40,7 +40,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 64394,Oramond Mino (Plains),"Dec 14, 2026 05:24",00:27h,27,1,ED 149,149,149,149,2683766,1597511,454291,178168,124255,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64394
 63018,Deeplings - Gray Island,"Nov 24, 2026 17:16",01:12h,72,1,EK 170,170,170,170,742095,742095,436825,344485,110807,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63018
 61252,Yalahar Grim Reapers,"Nov 03, 2026 15:33",01:00h,60,1,EM 300,300,300,300,7029420,3356600,412576,262528,150048,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61252
-60328,Grim Reaper,"Oct 23, 2026 08:59",00:17h,17,1,MS 314,314,314,314,3142069,2094712,410121,371802,10857,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60328
 63535,Grim Reaper,"Nov 30, 2026 18:00",00:18h,18,1,MS 352,352,352,352,3023250,2015500,409057,355610,16034,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63535
 60699,Grim Reaper,"Oct 27, 2026 09:27",00:15h,15,1,MS 317,317,317,317,7110172,2494800,402384,365252,9283,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60699
 61893,Gazer Spectre,"Nov 12, 2026 17:41",00:52h,52,1,ED 364,364,364,364,5097726,0,393865,354508,34109,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61893
@@ -49,3 +48,4 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 63948,Carlin Cults -3,"Dec 06, 2026 11:29",00:15h,15,1,ED 501,501,501,501,1821716,1718600,371924,334548,9344,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63948
 61904,Grim Reaper,"Nov 13, 2026 07:39",00:17h,17,1,MS 330,330,330,330,6266424,2203764,366046,310150,15837,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61904
 63584,Hydra,"Dec 01, 2026 09:51",00:19h,19,1,MS 352,352,352,352,1856305,620137,354502,327369,8592,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63584
+63188,Oramond/West Plains,"Nov 25, 2026 18:37",00:50h,50,1,EK 174,174,174,174,1372806,1372806,336250,182608,128034,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63188
