@@ -124,9 +124,9 @@ Oramond Demon,Walker,5.1,1,124,637,platinum coins|—||metal toes|—||gold coin
 Oramond Demon,Rot Elemental,10.3,1,15,154,strong mana potions|100||strong health potions|4||platinum coins|—||gold coins|—|
 Oramond Demon,Glooth Blob,3.4,1,15,51,gold coins|—||globs of glooth|—|
 Oramond Demon,Devourer,3.4,1,15,51,platinum coins|—||gold coins|—||globs of glooth|—|
-Oramond Mino (Plains),Worm Priestess,355.6,1,36,12800,
-Oramond Mino (Plains),Mooh'Tah Warrior,311.1,1,36,11200,platinum coins|—||mooh&#39;tah shells|—||gold coins|—|
-Oramond Mino (Plains),Minotaur Hunter,297.8,1,36,10720,strong mana potions|100||blank runes|7||strong health potions|4||royal spears|—|
+Oramond Mino (Plains),Worm Priestess,355.6,1,33,11733,
+Oramond Mino (Plains),Mooh'Tah Warrior,311.1,1,33,10266,platinum coins|—||mooh&#39;tah shells|—||gold coins|—|
+Oramond Mino (Plains),Minotaur Hunter,297.8,1,33,9826,strong mana potions|100||blank runes|7||strong health potions|4||royal spears|—|
 Oramond Mino (Plains),Blood Beast,264.4,1,15,3966,slime hearts|—||poisoned fangs|—||gold coins|—|
 Oramond/West Plains,Rot Elemental,326.4,1,15,4896,strong mana potions|100||strong health potions|4||platinum coins|—||gold coins|—|
 Oramond/West Plains,Glooth Blob,318.0,1,15,4770,gold coins|—||globs of glooth|—|
@@ -152,9 +152,9 @@ Pirats,Pirat Cutthroat,586.5,1,52,30495,ice rapiers|684||great health potions|�
 Pirats,Pirat Bombardier,226.5,1,52,11775,great mana potions|—|
 Pirats,Pirat Scoundrel,211.0,1,52,10970,great mana potions|—|
 Pirats,Exotic Bat,1.9,1,29,56,platinum coins|—||green mushrooms|—||great mana potions|—||dark mushrooms|—|
-Podzilla Quaras,Quara Raider,632.3,43,109,68924,platinum coins|—|
-Podzilla Quaras,Quara Looter,391.3,43,109,42652,platinum coins|—|
-Podzilla Quaras,Quara Plunderer,314.9,43,109,34328,platinum coins|—|
+Podzilla Quaras,Quara Raider,632.7,43,109,68967,platinum coins|—|
+Podzilla Quaras,Quara Looter,391.7,43,109,42696,platinum coins|—|
+Podzilla Quaras,Quara Plunderer,315.2,43,109,34353,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Raider,616.0,1,109,67144,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Looter,461.0,1,109,50249,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Plunderer,326.0,1,109,35534,platinum coins|—|
@@ -170,12 +170,12 @@ Roshamuul DP,Choking Fear,767.8,2,109,83691,brown crystal splinters|263||great s
 Roshamuul DP,Retching Horror,731.1,2,109,79686,pools of chitinous glue|—||platinum coins|—||great mana potions|—||great health potions|—|
 Roshamuul DP,Silencer,298.2,2,109,32501,silencer claws|3804|🧪|platinum coins|—||gold coins|—|
 Roshamuul DP,Frazzlemaw,310.2,2,103,31946,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
-Roshamuul Prison (-3),Demon Outcast,468.2,2,113,52910,small diamonds|241||small sapphires|214||small emeralds|161||ultimate health potions|91|
-Roshamuul Prison (-3),Plaguesmith,207.5,2,113,23445,battle hammers|112||two handed swords|—||steel shields|—||pieces of iron|—|
-Roshamuul Prison (-3),Dark Torturer,202.8,2,113,22920,soul orbs|—||platinum coins|—||ham|—||great mana potions|—|
-Roshamuul Prison (-3),Hellhound,39.8,2,195,7754,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
-Roshamuul Prison (-3),Blightwalker,38.9,2,141,5480,hailstorm rods|2623||demonic essence|898||ultimate health potions|91||blank runes|7|
-Roshamuul Prison (-3),Juggernaut,40.6,2,113,4585,demonic essence|898||small diamonds|241||small amethysts|172||small emeralds|161|
+Roshamuul Prison (-3),Demon Outcast,470.2,2,113,53129,small diamonds|241||small sapphires|214||small emeralds|161||ultimate health potions|91|
+Roshamuul Prison (-3),Plaguesmith,208.3,2,113,23538,battle hammers|112||two handed swords|—||steel shields|—||pieces of iron|—|
+Roshamuul Prison (-3),Dark Torturer,203.7,2,113,23012,soul orbs|—||platinum coins|—||ham|—||great mana potions|—|
+Roshamuul Prison (-3),Hellhound,40.0,2,195,7796,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+Roshamuul Prison (-3),Blightwalker,39.3,2,131,5154,hailstorm rods|2623||demonic essence|898||ultimate health potions|91||blank runes|7|
+Roshamuul Prison (-3),Juggernaut,40.7,2,113,4600,demonic essence|898||small diamonds|241||small amethysts|172||small emeralds|161|
 Roshamuul Prison (-3),Frazzlemaw,3.0,1,103,312,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
 Roshamuul Prison (-3),Nightmare,0.8,1,51,38,demonic essence|898||soul orbs|—||scythe legs|—||ham|—|
 Roshamuul Shock Heads,Frazzlemaw,332.0,1,103,34196,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
