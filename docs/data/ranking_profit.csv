@@ -10,7 +10,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 62080,Podzilla Quaras,"Nov 15, 2026 11:31",01:11h,71,1,MS 978,978,978,978,34679223,14528994,2120660,2069768,60222,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62080
 61283,Podzilla Quaras,"Nov 03, 2026 20:36",01:00h,60,1,MS 962,962,962,962,29897539,13287795,2087824,2027405,60419,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61283
 64267,Roshamuul Prison (-3),"Dec 11, 2026 20:22",00:38h,38,4,MS 343+ED 330+RP 315+EK 367,315,367,339,7013148,3109395,2064272,975917,689291,1,1,0,https://www.hunt-analyser.com/hunt_sessions/64267
-60703,Podzilla Quaras,"Oct 26, 2026 20:39",03:05h,185,1,MS 956,956,956,956,28366863,12803452,1958286,1903450,169078,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60703
 60848,Podzilla Quaras,"Oct 28, 2026 20:30",03:02h,182,1,MS 959,959,959,959,28414422,12783470,1928583,1905760,69229,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60848
 61141,Roshamuul West Mid,"Nov 02, 2026 01:12",01:31h,91,1,RP 510,510,510,510,8358584,5572393,1905728,1399041,768475,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61141
 62098,QUARA PODZILLA,"Nov 15, 2026 17:21",01:00h,60,1,MS 807,807,807,807,18796272,11333345,1850630,1603028,247602,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62098
@@ -49,3 +48,4 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61904,Grim Reaper,"Nov 13, 2026 07:39",00:17h,17,1,MS 330,330,330,330,6266424,2203764,366046,310150,15837,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61904
 63584,Hydra,"Dec 01, 2026 09:51",00:19h,19,1,MS 352,352,352,352,1856305,620137,354502,327369,8592,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63584
 63188,Oramond/West Plains,"Nov 25, 2026 18:37",00:50h,50,1,EK 174,174,174,174,1372806,1372806,336250,182608,128034,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63188
+62330,Cult Carlin -2 x2,"Nov 19, 2026 18:24",00:59h,59,2,ED 99+EK 96,96,99,98,1678771,890367,304404,109314,191838,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62330

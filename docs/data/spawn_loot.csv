@@ -7,13 +7,13 @@ Asura Mirror,Midnight Asura,568.1,3,65,36928,demonic essence|898||soul orbs|—|
 Asura Mirror,Dawnfire Asura,548.6,3,65,35656,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 Asura Mirror,Hellspawn,179.0,3,63,11274,hellspawn tails|—||great health potions|—||gold coins|—|
 Asura Mirror,Frost Flower Asura,135.7,3,63,8547,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
-Asura Mirror,True Midnight Asura,23.1,2,195,4494,
-Asura Mirror,True Dawnfire Asura,16.5,3,195,3221,
+Asura Mirror,True Midnight Asura,23.1,2,182,4195,
+Asura Mirror,True Dawnfire Asura,16.5,3,182,3006,
 Asura Mirror,True Frost Flower Asura,1.3,1,160,208,
 Asura cidadel -2,Silverfrost Sentinel,457.8,1,160,73244,small sapphires|214||platinum coins|—|
 Asura cidadel -2,Iceplume Strider,386.7,1,148,57226,small sapphires|214||platinum coins|—|
 Asura cidadel -2,True Frost Flower Asura,290.0,1,160,46400,
-Asura cidadel -2,True Midnight Asura,8.9,1,195,1733,
+Asura cidadel -2,True Midnight Asura,8.9,1,182,1617,
 Banuta -6,Hydra,157.6,1,79,12454,platinum coins|—||hydra heads|—||ham|—||gold coins|—|
 Banuta -6,Eternal Guardian,191.8,1,31,5944,spiked iron balls|—||small stones|—||platinum coins|—||gold coins|—|
 Banuta -6,Medusa,162.4,1,31,5032,ultimate health potions|91||strands of medusa hair|—||platinum coins|—||great mana potions|—|
@@ -51,7 +51,7 @@ Deeplings - Gray Island,Calamary,5.8,1,54,315,shrimp |—|
 Deeplings - Gray Island,Deepling Elite,1.7,1,54,89,
 Demons Goroma,Demon,129.8,1,124,16099,demonic essence|898||small amethysts|172||small emeralds|161||great spirit potions|113|
 Demons Goroma,Fire Elemental,308.9,1,26,8030,nothing |—|
-Demons Goroma,Hellhound,29.5,1,195,5754,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+Demons Goroma,Hellhound,29.5,1,182,5370,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
 Demons Goroma,Demon Skeleton,120.0,1,26,3120,throwing stars|—||gold coins|—||demonic skeletal hands|—|
 Demons Goroma,Dragon Lord,67.9,1,26,1764,green mushrooms|—||gold coins|—||dragon ham|—|
 Demons Goroma,Enlightened of the Cult,5.9,1,26,153,cultish masks|9344||gold coins|—|
@@ -73,8 +73,8 @@ Exotic cave,Exotic Cave Spider,245.9,1,29,7129,poison arrows|—||platinum coins
 Exotic cave,Pirat Cutthroat,4.4,1,52,228,ice rapiers|684||great health potions|—|
 Forbiden garden - true feverbloom asura,Winged Jaracal,293.3,1,199,58373,strong health potions|4||platinum coins|—|
 Forbiden garden - true feverbloom asura,True Feverbloom Asura,257.8,1,199,51297,
-Forbiden garden - true feverbloom asura,True Midnight Asura,226.7,1,195,44200,
-Forbiden garden - true feverbloom asura,True Dawnfire Asura,97.8,1,195,19066,
+Forbiden garden - true feverbloom asura,True Midnight Asura,226.7,1,182,41253,
+Forbiden garden - true feverbloom asura,True Dawnfire Asura,97.8,1,182,17795,
 Forbiden garden - true feverbloom asura,True Frost Flower Asura,70.0,1,160,11200,
 Forbiden garden - true feverbloom asura,Parder,1.1,1,46,51,red crystal fragments|—||parder teeth|—||parder furs|—||ham|—|
 Gazer ED Solo,Gazer Spectre,600.0,1,85,51000,brown crystal splinters|263||small diamonds|241||small sapphires|214||platinum coins|—|
@@ -124,9 +124,9 @@ Oramond Demon,Walker,5.1,1,124,637,platinum coins|—||metal toes|—||gold coin
 Oramond Demon,Rot Elemental,10.3,1,15,154,strong mana potions|100||strong health potions|4||platinum coins|—||gold coins|—|
 Oramond Demon,Glooth Blob,3.4,1,15,51,gold coins|—||globs of glooth|—|
 Oramond Demon,Devourer,3.4,1,15,51,platinum coins|—||gold coins|—||globs of glooth|—|
-Oramond Mino (Plains),Worm Priestess,355.6,1,33,11733,
-Oramond Mino (Plains),Mooh'Tah Warrior,311.1,1,33,10266,platinum coins|—||mooh&#39;tah shells|—||gold coins|—|
-Oramond Mino (Plains),Minotaur Hunter,297.8,1,33,9826,strong mana potions|100||blank runes|7||strong health potions|4||royal spears|—|
+Oramond Mino (Plains),Worm Priestess,355.6,1,30,10666,
+Oramond Mino (Plains),Mooh'Tah Warrior,311.1,1,30,9333,platinum coins|—||mooh&#39;tah shells|—||gold coins|—|
+Oramond Mino (Plains),Minotaur Hunter,297.8,1,30,8933,strong mana potions|100||blank runes|7||strong health potions|4||royal spears|—|
 Oramond Mino (Plains),Blood Beast,264.4,1,15,3966,slime hearts|—||poisoned fangs|—||gold coins|—|
 Oramond/West Plains,Rot Elemental,326.4,1,15,4896,strong mana potions|100||strong health potions|4||platinum coins|—||gold coins|—|
 Oramond/West Plains,Glooth Blob,318.0,1,15,4770,gold coins|—||globs of glooth|—|
@@ -152,9 +152,9 @@ Pirats,Pirat Cutthroat,586.5,1,52,30495,ice rapiers|684||great health potions|�
 Pirats,Pirat Bombardier,226.5,1,52,11775,great mana potions|—|
 Pirats,Pirat Scoundrel,211.0,1,52,10970,great mana potions|—|
 Pirats,Exotic Bat,1.9,1,29,56,platinum coins|—||green mushrooms|—||great mana potions|—||dark mushrooms|—|
-Podzilla Quaras,Quara Raider,632.7,43,109,68967,platinum coins|—|
-Podzilla Quaras,Quara Looter,391.7,43,109,42696,platinum coins|—|
-Podzilla Quaras,Quara Plunderer,315.2,43,109,34353,platinum coins|—|
+Podzilla Quaras,Quara Raider,632.9,43,109,68989,platinum coins|—|
+Podzilla Quaras,Quara Looter,391.9,43,109,42716,platinum coins|—|
+Podzilla Quaras,Quara Plunderer,315.3,43,109,34366,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Raider,616.0,1,109,67144,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Looter,461.0,1,109,50249,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Plunderer,326.0,1,109,35534,platinum coins|—|
@@ -173,7 +173,7 @@ Roshamuul DP,Frazzlemaw,310.2,2,103,31946,brown crystal splinters|263||platinum 
 Roshamuul Prison (-3),Demon Outcast,470.2,2,113,53129,small diamonds|241||small sapphires|214||small emeralds|161||ultimate health potions|91|
 Roshamuul Prison (-3),Plaguesmith,208.3,2,113,23538,battle hammers|112||two handed swords|—||steel shields|—||pieces of iron|—|
 Roshamuul Prison (-3),Dark Torturer,203.7,2,113,23012,soul orbs|—||platinum coins|—||ham|—||great mana potions|—|
-Roshamuul Prison (-3),Hellhound,40.0,2,195,7796,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+Roshamuul Prison (-3),Hellhound,40.0,2,182,7276,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
 Roshamuul Prison (-3),Blightwalker,39.3,2,131,5154,hailstorm rods|2623||demonic essence|898||ultimate health potions|91||blank runes|7|
 Roshamuul Prison (-3),Juggernaut,40.7,2,113,4600,demonic essence|898||small diamonds|241||small amethysts|172||small emeralds|161|
 Roshamuul Prison (-3),Frazzlemaw,3.0,1,103,312,brown crystal splinters|263||platinum coins|—||great mana potions|—||great health potions|—|
@@ -193,18 +193,18 @@ Teste 1 Quara Podizilla,Quara Plunderer,232.0,1,109,25288,platinum coins|—|
 Teste 2 Quara Podizilla,Quara Raider,427.5,1,109,46597,platinum coins|—|
 Teste 2 Quara Podizilla,Quara Looter,320.6,1,109,34948,platinum coins|—|
 Teste 2 Quara Podizilla,Quara Plunderer,233.4,1,109,25444,platinum coins|—|
-True Asura,True Midnight Asura,319.5,1,195,62302,
-True Asura,True Dawnfire Asura,273.0,1,195,53235,
-True Asura,Hellhound,76.5,1,195,14917,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+True Asura,True Midnight Asura,319.5,1,182,58149,
+True Asura,True Dawnfire Asura,273.0,1,182,49686,
+True Asura,Hellhound,76.5,1,182,13923,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
 True Asura,True Frost Flower Asura,70.5,1,160,11280,
 True Asura,Hellspawn,4.5,1,63,283,hellspawn tails|—||great health potions|—||gold coins|—|
 True Asura,Midnight Asura,3.0,1,65,195,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 True Asura,Dawnfire Asura,1.5,1,65,97,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 True Asura,Frost Flower Asura,1.5,1,63,94,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
-True asuras,True Midnight Asura,580.9,5,195,113280,
-True asuras,True Dawnfire Asura,488.3,5,195,95222,
-True asuras,Hellhound,150.4,5,195,29324,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
-True asuras,True Frost Flower Asura,129.9,5,160,20780,
+True asuras,True Midnight Asura,575.2,4,182,104686,
+True asuras,True Dawnfire Asura,485.2,4,182,88299,
+True asuras,Hellhound,148.2,4,182,26974,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+True asuras,True Frost Flower Asura,129.0,4,160,20641,
 True asuras,Frost Flower Asura,5.0,1,63,315,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
 True asuras,Nomad,1.1,3,79,86,gold coins|—|
 True asuras,Midnight Asura,1.0,1,65,65,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
@@ -254,18 +254,18 @@ asura e infernatil,Hellfire Fighter,116.4,1,414,48197,demonic essence|898||blank
 asura e infernatil,Vexclaw,110.1,1,414,45601,demonic essence|898||great spirit potions|113||ultimate health potions|91||vexclaw talons|—|
 asura e infernatil,Hellflayer,51.9,1,414,21503,demonic essence|898||great spirit potions|113||ultimate health potions|91||platinum coins|—|
 asura e infernatil,Fury,51.0,1,414,21132,terra rods|1560||demonic essence|898||soul orbs|—||slightly rusted legs|—|
-asura e infernatil,Hellhound,77.0,1,195,15017,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
-asura e infernatil,True Midnight Asura,50.1,1,195,9779,
-asura e infernatil,True Dawnfire Asura,46.6,1,195,9080,
+asura e infernatil,Hellhound,77.0,1,182,14016,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+asura e infernatil,True Midnight Asura,50.1,1,182,9127,
+asura e infernatil,True Dawnfire Asura,46.6,1,182,8475,
 asura e infernatil,True Frost Flower Asura,4.5,1,160,716,
 asura e infernatil,Rage Squid,0.9,1,414,370,great spirit potions|113||ultimate health potions|91||platinum coins|—||inkwells|—|
 asura e infernatil,Energuardian of Tales,0.9,1,414,370,small amethysts|172||ultimate health potions|91||glowing runes|—||book pages|—|
 asuras,Midnight Asura,753.5,1,65,48976,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 asuras,Dawnfire Asura,750.7,1,65,48795,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 asuras,Hellspawn,207.9,1,63,13098,hellspawn tails|—||great health potions|—||gold coins|—|
-asuras,True Midnight Asura,29.3,1,195,5713,
+asuras,True Midnight Asura,29.3,1,182,5333,
 asuras,Frost Flower Asura,82.3,1,63,5186,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
-asuras,True Dawnfire Asura,20.9,1,195,4081,
+asuras,True Dawnfire Asura,20.9,1,182,3809,
 dark faun cave,Dark Faun,227.4,1,14,3183,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
 dark faun cave,Twisted Pooka,203.7,1,14,2851,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
 dark faun cave,Boogy,55.3,1,14,773,strong health potions|4||shimmering beetles|—|📦|gold coins|—||fairy wings|—|🧪
@@ -286,15 +286,15 @@ feyrist,Wisp,9.2,1,28,258,
 ❄️ Iceplume Strider – Bounty Hunt,Silverfrost Sentinel,375.7,1,160,60118,small sapphires|214||platinum coins|—|
 ❄️ Iceplume Strider – Bounty Hunt,Iceplume Strider,352.1,1,148,52115,small sapphires|214||platinum coins|—|
 ❄️ Iceplume Strider – Bounty Hunt,True Frost Flower Asura,317.7,1,160,50832,
-❄️ Iceplume Strider – Bounty Hunt,True Midnight Asura,78.7,1,195,15344,
+❄️ Iceplume Strider – Bounty Hunt,True Midnight Asura,78.7,1,182,14321,
 ❄️ Iceplume Strider – Test Hunt,Silverfrost Sentinel,375.0,1,160,60000,small sapphires|214||platinum coins|—|
 ❄️ Iceplume Strider – Test Hunt,Iceplume Strider,369.0,1,148,54612,small sapphires|214||platinum coins|—|
 ❄️ Iceplume Strider – Test Hunt,True Frost Flower Asura,276.0,1,160,44160,
-❄️ Iceplume Strider – Test Hunt,True Midnight Asura,51.0,1,195,9945,
+❄️ Iceplume Strider – Test Hunt,True Midnight Asura,51.0,1,182,9282,
 💀 Choking Fear – Bounty Hunt (Upper Roshamuul North),Choking Fear,694.0,1,109,75646,brown crystal splinters|263||great spirit potions|113||ultimate health potions|91||platinum coins|—|
 💀 Choking Fear – Bounty Hunt (Upper Roshamuul North),Retching Horror,550.0,1,109,59950,pools of chitinous glue|—||platinum coins|—||great mana potions|—||great health potions|—|
 💀 Choking Fear – Bounty Hunt (Upper Roshamuul North),Silencer,304.0,1,109,33136,silencer claws|3804|🧪|platinum coins|—||gold coins|—|
 🔥 Asura Citadel Hunt,Silverfrost Sentinel,402.3,1,160,64367,small sapphires|214||platinum coins|—|
 🔥 Asura Citadel Hunt,Iceplume Strider,363.0,1,148,53716,small sapphires|214||platinum coins|—|
 🔥 Asura Citadel Hunt,True Frost Flower Asura,323.6,1,160,51777,
-🔥 Asura Citadel Hunt,True Midnight Asura,71.8,1,195,14001,
+🔥 Asura Citadel Hunt,True Midnight Asura,71.8,1,182,13068,
