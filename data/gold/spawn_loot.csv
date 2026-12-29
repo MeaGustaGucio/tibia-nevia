@@ -152,9 +152,9 @@ Pirats,Pirat Cutthroat,586.5,1,52,30495,ice rapiers|684||great health potions|�
 Pirats,Pirat Bombardier,226.5,1,52,11775,great mana potions|—|
 Pirats,Pirat Scoundrel,211.0,1,52,10970,great mana potions|—|
 Pirats,Exotic Bat,1.9,1,29,56,platinum coins|—||green mushrooms|—||great mana potions|—||dark mushrooms|—|
-Podzilla Quaras,Quara Raider,633.3,43,109,69033,platinum coins|—|
-Podzilla Quaras,Quara Looter,392.3,43,109,42757,platinum coins|—|
-Podzilla Quaras,Quara Plunderer,315.5,43,109,34392,platinum coins|—|
+Podzilla Quaras,Quara Raider,633.5,43,109,69055,platinum coins|—|
+Podzilla Quaras,Quara Looter,392.5,43,109,42778,platinum coins|—|
+Podzilla Quaras,Quara Plunderer,315.6,43,109,34405,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Raider,616.0,1,109,67144,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Looter,461.0,1,109,50249,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Plunderer,326.0,1,109,35534,platinum coins|—|
@@ -201,12 +201,12 @@ True Asura,Hellspawn,4.5,1,63,283,hellspawn tails|—||great health potions|—|
 True Asura,Midnight Asura,3.0,1,65,195,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 True Asura,Dawnfire Asura,1.5,1,65,97,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 True Asura,Frost Flower Asura,1.5,1,63,94,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
-True asuras,True Midnight Asura,575.2,4,182,104686,
-True asuras,True Dawnfire Asura,485.2,4,182,88299,
-True asuras,Hellhound,148.2,4,182,26974,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
-True asuras,True Frost Flower Asura,129.0,4,160,20641,
+True asuras,True Midnight Asura,567.5,3,182,103277,
+True asuras,True Dawnfire Asura,484.3,3,182,88139,
+True asuras,Hellhound,144.6,3,182,26322,demonic essence|898||blazing bones|363||black pearls|231||great spirit potions|113|
+True asuras,True Frost Flower Asura,128.6,3,160,20582,
 True asuras,Frost Flower Asura,5.0,1,63,315,demonic essence|898||assassin stars|4||soul orbs|—||platinum coins|—|
-True asuras,Nomad,1.1,3,79,86,gold coins|—|
+True asuras,Nomad,1.2,2,79,98,gold coins|—|
 True asuras,Midnight Asura,1.0,1,65,65,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 True asuras,Dawnfire Asura,1.0,1,65,65,demonic essence|898||soul orbs|—||platinum coins|—||peacock feather fans|—|
 True asuras,Hellspawn,1.0,1,63,63,hellspawn tails|—||great health potions|—||gold coins|—|

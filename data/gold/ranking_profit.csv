@@ -28,7 +28,6 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61419,Oramond Demon,"Nov 05, 2026 19:18",00:35h,35,1,ED 475,475,475,475,2333264,1555512,662062,566811,55563,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61419
 61378,Hyaena Lairs (North),"Nov 05, 2026 12:22",00:21h,21,1,RP 263,263,263,263,3079940,1776220,619440,367925,88030,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61378
 61017,Gazer Spectre,"Oct 31, 2026 10:14",01:00h,60,1,ED 362,362,362,362,3131730,0,609726,533955,75771,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61017
-60902,Gazer Spectre,"Oct 29, 2026 18:37",00:16h,16,1,ED 361,361,361,361,3012187,0,587175,533265,14376,1,1,0,https://www.hunt-analyser.com/hunt_sessions/60902
 61952,Gazer Spectre,"Nov 13, 2026 11:51",00:39h,39,1,ED 364,364,364,364,4221000,2012769,572154,535486,23834,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61952
 62299,Gazer Spectre,"Nov 19, 2026 00:18",00:44h,44,1,ED 366,366,366,366,4921817,2009700,521045,497839,17018,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62299
 61716,Gazer Spectre,"Nov 09, 2026 20:34",00:46h,46,1,ED 363,363,363,363,2910600,0,466152,419604,35686,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61716
@@ -49,3 +48,4 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 63516,dark faun cave,"Nov 29, 2026 18:37",00:38h,38,1,MS 110,110,110,110,602436,401624,103505,58132,28736,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63516
 63000,Drefia Elder Wyrms Test,"Nov 24, 2026 13:03",01:36h,96,1,EK 170,170,170,170,634771,0,87406,19852,108086,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63000
 63978,Barkless Fanatic / Rapidrespawn,"Dec 06, 2026 23:16",02:03h,123,1,EK 189,189,189,189,4666475,1761395,64680,-139690,418959,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63978
+63287,Barkless Solo,"Nov 26, 2026 23:27",01:11h,71,1,EK 177,177,177,177,2261473,1615366,45705,-116339,191751,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63287
