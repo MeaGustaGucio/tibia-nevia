@@ -15,6 +15,7 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 62659,Podzilla Quaras,"Nov 22, 2026 17:44",05:36h,336,1,MS 993,993,993,993,40486495,9983137,1636692,-379849,11292631,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62659
 61578,After bones + East Bones - EK 680 (with Surrender),"Nov 07, 2026 14:14",01:01h,61,1,EK 680,680,680,680,7442279,5525027,1538811,1473641,66256,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61578
 63510,Weretigers -2,"Nov 29, 2026 22:00",01:01h,61,1,EK 432,432,432,432,6945972,3760628,1523322,1253438,274382,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63510
+65453,weretiger 2,"Dec 30, 2026 01:21",00:43h,43,1,MS 355,355,355,355,7944770,4105779,1472697,1465530,5136,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65453
 61127,Weretigers -2,"Nov 01, 2026 18:15",00:41h,41,2,EM 296+EK 297,296,297,296,4187966,2936034,1451814,968599,330197,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61127
 63552,Roshamuul Prison (-3),"Nov 30, 2026 19:01",01:19h,79,4,MS 340+ED 320+RP 310+EK 354,310,354,331,4081196,2465140,1405369,551351,1124456,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63552
 61205,Weretigers -2,"Nov 02, 2026 20:12",01:06h,66,2,EK 299+EM 297,297,299,298,4323225,2882151,1314291,853071,507341,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61205
@@ -25,6 +26,7 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61121,Weretigers -1,"Nov 01, 2026 16:05",01:00h,60,1,EM 295,295,295,295,3854405,2569607,821167,509386,311781,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61121
 61317,Weretigers -1,"Nov 04, 2026 12:08",01:02h,62,1,EM 303,303,303,303,3807281,2538187,819110,533994,294620,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61317
 61166,Gazer ED Solo,"Nov 02, 2026 09:36",01:00h,60,1,ED 298,298,298,298,4569652,3046435,778289,480865,297424,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61166
+65400,weretiger,"Dec 29, 2026 02:15",00:54h,54,1,MS 354,354,354,354,6587815,2768264,676103,664590,10362,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65400
 61419,Oramond Demon,"Nov 05, 2026 19:18",00:35h,35,1,ED 475,475,475,475,2333264,1555512,662062,566811,55563,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61419
 61378,Hyaena Lairs (North),"Nov 05, 2026 12:22",00:21h,21,1,RP 263,263,263,263,3079940,1776220,619440,367925,88030,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61378
 61017,Gazer Spectre,"Oct 31, 2026 10:14",01:00h,60,1,ED 362,362,362,362,3131730,0,609726,533955,75771,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61017
@@ -47,5 +49,3 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 63004,Yalahar Sunkenquarter,"Nov 24, 2026 14:53",01:49h,109,1,EK 170,170,170,170,927003,927003,193328,110559,150363,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63004
 63516,dark faun cave,"Nov 29, 2026 18:37",00:38h,38,1,MS 110,110,110,110,602436,401624,103505,58132,28736,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63516
 63000,Drefia Elder Wyrms Test,"Nov 24, 2026 13:03",01:36h,96,1,EK 170,170,170,170,634771,0,87406,19852,108086,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63000
-63978,Barkless Fanatic / Rapidrespawn,"Dec 06, 2026 23:16",02:03h,123,1,EK 189,189,189,189,4666475,1761395,64680,-139690,418959,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63978
-63287,Barkless Solo,"Nov 26, 2026 23:27",01:11h,71,1,EK 177,177,177,177,2261473,1615366,45705,-116339,191751,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63287
