@@ -24,6 +24,8 @@ Barkless Fullwaste,Barkless Devotee,303.8,1,4,1215,gold coins|—|
 Barkless Fullwaste,Barkless Fanatic,296.8,1,4,1187,gold coins|—||fig leafs|—|
 Barkless Solo,Barkless Devotee,356.6,1,4,1426,gold coins|—|
 Barkless Solo,Barkless Fanatic,332.1,1,4,1328,gold coins|—||fig leafs|—|
+Book World Ch 3,Lion Hydra,676.0,1,932,630032,platinum coins|—||gold coins|—|
+Book World Ch 3,Bluebeak,597.0,1,932,556404,platinum coins|—||gold coins|—|
 Burster Spectre Darashia,Burster Spectre,627.9,1,85,53367,great spirit potions|113||platinum coins|—|
 Burster Spectres,Burster Spectre,911.7,1,85,77491,great spirit potions|113||platinum coins|—|
 Carlin Cults -3,Cult Believer,860.0,1,14,12040,meat|—||gold coins|—|
@@ -95,12 +97,15 @@ Hydra,Nomad,6.3,1,79,498,gold coins|—|
 Hydra,Wasp,3.2,1,79,249,
 Hydra,Bug,3.2,1,79,249,gold coins|—|
 Hydra,Bandit,3.2,1,79,249,brass shields|22||maces|—||leather legs|—||gold coins|—|
-Lava Lurkers,Ravenous Lava Lurker,583.5,1,,,
+Lava Lurkers,Ravenous Lava Lurker,585.7,2,,,
 Medusa tower,Serpent Spawn,277.8,1,36,10001,small sapphires|214||snake skins|—||green mushrooms|—||gold coins|—|
 Medusa tower,Behemoth,237.4,1,36,8546,battle stones|128||assassin stars|4||platinum coins|—||meat|—|
 Medusa tower,Medusa,178.7,1,31,5539,ultimate health potions|91||strands of medusa hair|—||platinum coins|—||great mana potions|—|
 Medusa tower,Omnivora,123.9,1,36,4460,white mushrooms|—||ham|—||gold coins|—||fish|—|
 Medusa tower,Clay Guardian,83.5,1,36,3005,blank runes|7||small stones|—||lumps of earth|—||gold coins|—|
+Mino Camp,Mooh'Tah Warrior,355.4,1,422,149972,platinum coins|—||mooh&#39;tah shells|—||gold coins|—|
+Mino Camp,Worm Priestess,235.4,1,422,99332,
+Mino Camp,Minotaur Hunter,166.2,1,26,4320,strong mana potions|100||blank runes|7||strong health potions|4||royal spears|—|
 Norc Castle,Norcferatu Heartless,360.0,1,86,30960,platinum coins|—|
 Norc Castle,Norcferatu Nightweaver,352.0,1,86,30272,platinum coins|—|
 Norc Castle,Varg,252.0,1,86,21672,platinum coins|—|
@@ -124,8 +129,8 @@ Oramond Demon,Walker,5.1,1,124,637,platinum coins|—||metal toes|—||gold coin
 Oramond Demon,Rot Elemental,10.3,1,15,154,strong mana potions|100||strong health potions|4||platinum coins|—||gold coins|—|
 Oramond Demon,Glooth Blob,3.4,1,15,51,gold coins|—||globs of glooth|—|
 Oramond Demon,Devourer,3.4,1,15,51,platinum coins|—||gold coins|—||globs of glooth|—|
-Oramond Mino (Plains),Worm Priestess,355.6,1,26,9244,
-Oramond Mino (Plains),Mooh'Tah Warrior,311.1,1,26,8088,platinum coins|—||mooh&#39;tah shells|—||gold coins|—|
+Oramond Mino (Plains),Worm Priestess,355.6,1,422,150044,
+Oramond Mino (Plains),Mooh'Tah Warrior,311.1,1,422,131288,platinum coins|—||mooh&#39;tah shells|—||gold coins|—|
 Oramond Mino (Plains),Minotaur Hunter,297.8,1,26,7742,strong mana potions|100||blank runes|7||strong health potions|4||royal spears|—|
 Oramond Mino (Plains),Blood Beast,264.4,1,15,3966,slime hearts|—||poisoned fangs|—||gold coins|—|
 Oramond/West Plains,Rot Elemental,326.4,1,15,4896,strong mana potions|100||strong health potions|4||platinum coins|—||gold coins|—|
@@ -152,9 +157,9 @@ Pirats,Pirat Cutthroat,586.5,1,52,30495,ice rapiers|684||great health potions|�
 Pirats,Pirat Bombardier,226.5,1,52,11775,great mana potions|—|
 Pirats,Pirat Scoundrel,211.0,1,52,10970,great mana potions|—|
 Pirats,Exotic Bat,1.9,1,29,56,platinum coins|—||green mushrooms|—||great mana potions|—||dark mushrooms|—|
-Podzilla Quaras,Quara Raider,633.9,43,109,69099,platinum coins|—|
-Podzilla Quaras,Quara Looter,392.8,43,109,42819,platinum coins|—|
-Podzilla Quaras,Quara Plunderer,315.9,43,109,34430,platinum coins|—|
+Podzilla Quaras,Quara Raider,638.0,42,109,69546,platinum coins|—|
+Podzilla Quaras,Quara Looter,393.8,42,109,42926,platinum coins|—|
+Podzilla Quaras,Quara Plunderer,317.7,42,109,34626,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Raider,616.0,1,109,67144,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Looter,461.0,1,109,50249,platinum coins|—|
 Podzilla Quaras - Bug Chain effect,Quara Plunderer,326.0,1,109,35534,platinum coins|—|
@@ -226,9 +231,9 @@ Weretigers -1,White Weretiger,95.8,2,89,8530,weretiger teeth|—||platinum coins
 Weretigers -2,Cunning Werepanther,538.5,3,89,47929,platinum coins|—||gold coins|—|
 Weretigers -2,Weretiger,317.8,3,89,28285,weretiger teeth|—||platinum coins|—||gold coins|—|
 Weretigers -2,White Weretiger,183.5,3,89,16329,weretiger teeth|—||platinum coins|—||gold coins|—|
-Weretigers -2,Tiger,1.5,1,479,700,meat and striped fur |—|
-Weretigers -2,Scorpion,1.5,1,479,700,
 Weretigers -2,Werecrocodile,10.2,1,46,471,werecrocodile tongues|—||platinum coins|—||gold coins|—|
+Weretigers -2,Tiger,1.5,1,319,466,meat and striped fur |—|
+Weretigers -2,Scorpion,1.5,1,319,466,
 Weretigers -2,Werepanther,8.8,1,46,403,werepanther claws|—||platinum coins|—||gold coins|—|
 Weretigers -2,White Tiger,6.3,2,46,290,meat and striped fur |—|
 Weretigers -2,Crocodile,4.4,1,46,201,pieces of crocodile leather|—||ham|—||gold coins|—|
@@ -280,8 +285,8 @@ feyrist,Wisp,9.2,1,28,258,
 weretiger,Cunning Werepanther,371.1,1,89,33028,platinum coins|—||gold coins|—|
 weretiger,Weretiger,197.8,1,89,17602,weretiger teeth|—||platinum coins|—||gold coins|—|
 weretiger,White Weretiger,124.4,1,89,11075,weretiger teeth|—||platinum coins|—||gold coins|—|
-weretiger,Scorpion,4.4,1,479,2128,
-weretiger,Tiger,1.1,1,479,532,meat and striped fur |—|
+weretiger,Scorpion,4.4,1,319,1417,
+weretiger,Tiger,1.1,1,319,354,meat and striped fur |—|
 weretiger,White Tiger,5.6,1,46,255,meat and striped fur |—|
 weretiger 2,Cunning Werepanther,524.7,1,89,46693,platinum coins|—||gold coins|—|
 weretiger 2,Weretiger,320.9,1,89,28562,weretiger teeth|—||platinum coins|—||gold coins|—|

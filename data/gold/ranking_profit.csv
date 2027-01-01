@@ -16,14 +16,13 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61578,After bones + East Bones - EK 680 (with Surrender),"Nov 07, 2026 14:14",01:01h,61,1,EK 680,680,680,680,7442279,5525027,1538811,1473641,66256,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61578
 63510,Weretigers -2,"Nov 29, 2026 22:00",01:01h,61,1,EK 432,432,432,432,6945972,3760628,1523322,1253438,274382,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63510
 65453,weretiger 2,"Dec 30, 2026 01:21",00:43h,43,1,MS 355,355,355,355,7944770,4105779,1472697,1465530,5136,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65453
-61127,Weretigers -2,"Nov 01, 2026 18:15",00:41h,41,2,EM 296+EK 297,296,297,296,4187966,2936034,1451814,968599,330197,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61127
 63552,Roshamuul Prison (-3),"Nov 30, 2026 19:01",01:19h,79,4,MS 340+ED 320+RP 310+EK 354,310,354,331,4081196,2465140,1405369,551351,1124456,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63552
 61205,Weretigers -2,"Nov 02, 2026 20:12",01:06h,66,2,EK 299+EM 297,297,299,298,4323225,2882151,1314291,853071,507341,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61205
+65532,Book World Ch 3,"Dec 31, 2026 06:15",01:00h,60,1,EM 272,272,272,272,6149038,3153503,1187577,1026181,161396,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65532
 62548,Podzilla Quaras,"Nov 21, 2026 15:21",08:28h,508,1,MS 988,988,988,988,28327458,7287459,1176776,-266228,12217426,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62548
 63547,Gazer Spectres,"Nov 30, 2026 11:31",00:30h,30,1,RP 727,727,727,727,5138280,3425520,1121518,788252,166633,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63547
 61492,Weretiger -2,"Nov 06, 2026 16:57",00:58h,58,1,ED 476,476,476,476,5403345,3602230,1031803,988901,41472,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61492
 63380,Burster Spectres,"Nov 28, 2026 06:18",00:36h,36,1,RP 725,725,725,725,8208541,5472361,1029252,858643,102365,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63380
-61121,Weretigers -1,"Nov 01, 2026 16:05",01:00h,60,1,EM 295,295,295,295,3854405,2569607,821167,509386,311781,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61121
 61317,Weretigers -1,"Nov 04, 2026 12:08",01:02h,62,1,EM 303,303,303,303,3807281,2538187,819110,533994,294620,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61317
 61166,Gazer ED Solo,"Nov 02, 2026 09:36",01:00h,60,1,ED 298,298,298,298,4569652,3046435,778289,480865,297424,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61166
 65400,weretiger,"Dec 29, 2026 02:15",00:54h,54,1,MS 354,354,354,354,6587815,2768264,676103,664590,10362,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65400
@@ -42,6 +41,7 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 61904,Grim Reaper,"Nov 13, 2026 07:39",00:17h,17,1,MS 330,330,330,330,6266424,2203764,366046,310150,15837,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61904
 63584,Hydra,"Dec 01, 2026 09:51",00:19h,19,1,MS 352,352,352,352,1856305,620137,354502,327369,8592,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63584
 63188,Oramond/West Plains,"Nov 25, 2026 18:37",00:50h,50,1,EK 174,174,174,174,1372806,1372806,336250,182608,128034,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63188
+65548,Mino Camp,"Dec 27, 2026 23:08",00:26h,26,1,MS 192,192,192,192,3094980,955959,319874,39101,121668,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65548
 62330,Cult Carlin -2 x2,"Nov 19, 2026 18:24",00:59h,59,2,ED 99+EK 96,96,99,98,1678771,890367,304404,109314,191838,1,1,0,https://www.hunt-analyser.com/hunt_sessions/62330
 61514,Grim Reaper,"Nov 07, 2026 08:40",00:05h,5,1,MS 328,328,328,328,4206600,2804400,292860,256848,3001,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61514
 63458,feyrist,"Nov 29, 2026 05:11",00:39h,39,1,MS 110,110,110,110,596307,397538,219743,136970,53802,1,1,0,https://www.hunt-analyser.com/hunt_sessions/63458

@@ -1,4 +1,5 @@
 spawn,norm,consensus_h,spread_pct,n_sources,members,sources
+Book World Ch 3,Book World Ch 3,1186436,0.0,2,Book World Ch 3,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
 Oramond Minos,Oramond Minos,1000000,1.0,1,Oramond Minos,guide:TibiaVault (2026-03)
 Roshamuul Prison,Roshamuul Prison,750000,0.67,1,Roshamuul Prison,guide:MMOKB (2026-07-24)
 Cobra Bastion,Cobra Bastion,650000,0.46,1,Cobra Bastion,guide:MMOKB (2026-07-24)
@@ -10,7 +11,7 @@ Burster Spectres,Burster Spectres,250000,0.4,1,Burster Spectres,guide:MMOKB (202
 Iksupan,Iksupan,225000,1.33,2,Iksupan,community:gracze (link)
 Edron Heroes -2-3,Edron Heroes -2-3,150000,0.0,1,Edron Heroes -2-3,community:gracze (link)
 Mutated Tigers Alchemy,Mutated Tigers Alchemy,148000,0.0,1,Mutated Tigers Alchemy,community:gracze (link)
-Weretigers -2,Weretigers -1,97937,13.52,4,Weretigers -1|Weretigers -2,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
+Weretigers -2,Weretigers -2,94786,12.87,2,Weretigers -2,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
 Gazer ED Solo,Gazer ED Solo,58533,12.3,2,Gazer ED Solo,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
 Yalahar Grim Reapers,Yalahar Grim Reapers,31818,11.97,2,Yalahar Grim Reapers,computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
 Hyaena Lairs (North),Hyaena Lairs (North),28834,20.48,2,Hyaena Lairs (North),computed:sesje+kille (nasz model)|measured:mediana loot/h z sesji
