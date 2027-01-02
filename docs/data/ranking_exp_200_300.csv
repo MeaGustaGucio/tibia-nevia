@@ -1,10 +1,14 @@
 id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lvl,xp_h,raw_xp_h,loot_h,balance_h,supplies_total,supplies_known,has_creature_stats,event_flag,url
 50318,Grim Reaper Yalahar,"Jul 03, 2026 23:26",01:00h,60,1,EK 247,247,247,247,11772750,2626250,343602,221570,122032,1,1,0,https://www.hunt-analyser.com/hunt_sessions/50318
 50364,Grim Reaper Yalahar,"Jul 04, 2026 12:27",00:30h,30,1,EK 253,253,253,253,10939500,2917200,406430,305720,50355,1,1,0,https://www.hunt-analyser.com/hunt_sessions/50364
+65568,Book World Ch 4,"Jan 01, 2027 06:27",01:00h,60,1,EM 272,272,272,272,9161167,3972419,1002501,664807,337694,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65568
 50574,Grim reaper Yalahar,"Jul 07, 2026 10:43",01:43h,103,1,,0,0,250,7795404,2957708,-27833,-27834,0,0,1,0,https://www.hunt-analyser.com/hunt_sessions/50574
+65574,Book World Ch 4,"Jan 01, 2027 08:35",00:20h,20,1,EM 272,272,272,272,7356624,3772791,1118706,787497,110403,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65574
 53745,Grim Reaper (Yalahar),"Aug 12, 2026 23:17",01:00h,60,1,EK 279,279,279,279,7256749,2863850,273241,167481,105760,1,1,0,https://www.hunt-analyser.com/hunt_sessions/53745
 61252,Yalahar Grim Reapers,"Nov 03, 2026 15:33",01:00h,60,1,EM 300,300,300,300,7029420,3356600,412576,262528,150048,1,1,0,https://www.hunt-analyser.com/hunt_sessions/61252
+65605,Book World Ch 3,"Jan 01, 2027 16:45",01:00h,60,1,EM 276,276,276,276,6641191,3405901,857544,779273,78271,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65605
 51722,Duo burried cathedral,"Jul 20, 2026 12:07",00:37h,37,2,EK 300+ED 199,199,300,250,6523629,3125691,1262110,437458,508535,1,1,0,https://www.hunt-analyser.com/hunt_sessions/51722
+65607,Book World Ch 3,"Jan 01, 2027 17:50",01:00h,60,1,EM 276,276,276,276,6512030,3339665,893740,863527,30213,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65607
 65532,Book World Ch 3,"Dec 31, 2026 06:15",01:00h,60,1,EM 272,272,272,272,6149038,3153503,1187577,1026181,161396,1,1,0,https://www.hunt-analyser.com/hunt_sessions/65532
 45449,Yalahar Grim reaper 3kk/h Raw,"Mar 30, 2026 07:09",02:45h,165,1,EK 201,201,201,201,6009728,2201308,330750,-83590,1139432,1,1,0,https://www.hunt-analyser.com/hunt_sessions/45449
 52064,BOOK WORLD,"Jul 25, 2026 05:32",00:53h,53,1,ED 242,242,242,242,5647162,2303858,594240,384268,185475,1,1,0,https://www.hunt-analyser.com/hunt_sessions/52064
@@ -45,7 +49,3 @@ id,spawn,hunt_date,duration,minutes,party_size,party_comp,min_lvl,max_lvl,avg_lv
 43679,werehyena North,"Feb 17, 2026 11:02",00:53h,53,1,RP 218,218,218,218,2453613,1635743,541262,219491,284231,1,1,0,https://www.hunt-analyser.com/hunt_sessions/43679
 53187,Medusa Tower,"Aug 07, 2026 00:20",00:41h,41,1,EK 265,265,265,265,2352645,1568429,360442,245824,78322,1,1,0,https://www.hunt-analyser.com/hunt_sessions/53187
 45096,Werehyena EK 245lvl,"Mar 20, 2026 19:05",01:00h,60,1,EK 245,245,245,245,2338082,1182178,487570,213796,273774,1,1,0,https://www.hunt-analyser.com/hunt_sessions/45096
-43565,Werehyena north,"Feb 14, 2026 00:40",02:03h,123,1,RP 214,214,214,214,2263969,1513963,496208,163216,682634,1,1,0,https://www.hunt-analyser.com/hunt_sessions/43565
-44744,Werehyena South :D,"Mar 11, 2026 19:22",01:18h,78,1,RP 270,270,270,270,2219461,2115384,614908,311005,395074,1,1,0,https://www.hunt-analyser.com/hunt_sessions/44744
-53352,Lycanthrope Grounds (Edron),"Aug 08, 2026 20:04",00:15h,15,1,EK 271,271,271,271,2207516,1471680,477892,379412,24620,1,1,0,https://www.hunt-analyser.com/hunt_sessions/53352
-53711,Gnomegate Lava Hot Spot,"Aug 12, 2026 19:52",00:25h,25,1,EK 276,276,276,276,2131941,1184419,585235,538396,19516,1,1,0,https://www.hunt-analyser.com/hunt_sessions/53711
